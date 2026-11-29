@@ -1,27 +1,9 @@
 {
-  "generatedAt": "2026-11-28T22:28:53.865Z",
-  "baseDate": "2026-11-29",
-  "ensuredThrough": "2026-12-06",
+  "generatedAt": "2026-11-29T22:43:12.954Z",
+  "baseDate": "2026-11-30",
+  "ensuredThrough": "2026-12-07",
   "today": "output/today.png",
   "generated": [
-    {
-      "date": "2026-11-29",
-      "output": "output/2026/2026.11/2026.11.29.png",
-      "selectedTheme": "National Unity Day",
-      "selectedMotif": "sportsMedals",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 26,
-        "jitter": 1.982,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 16.982
-      },
-      "discardedCount": 1
-    },
     {
       "date": "2026-11-30",
       "output": "output/2026/2026.11/2026.11.30.png",
@@ -147,6 +129,24 @@
         "finalScore": 25.194
       },
       "discardedCount": 4
+    },
+    {
+      "date": "2026-12-07",
+      "output": "output/2026/2026.12/2026.12.07.png",
+      "selectedTheme": "St. Ambrose",
+      "selectedMotif": "petals",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 62,
+        "popularity": 8,
+        "jitter": 2.446,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 8,
+        "colorPenalty": 42,
+        "finalScore": -19.554
+      },
+      "discardedCount": 1
     }
   ],
   "skipped": [],

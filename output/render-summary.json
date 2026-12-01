@@ -1,27 +1,9 @@
 {
-  "generatedAt": "2026-11-29T22:43:12.954Z",
-  "baseDate": "2026-11-30",
-  "ensuredThrough": "2026-12-07",
+  "generatedAt": "2026-12-01T06:37:17.967Z",
+  "baseDate": "2026-12-01",
+  "ensuredThrough": "2026-12-08",
   "today": "output/today.png",
   "generated": [
-    {
-      "date": "2026-11-30",
-      "output": "output/2026/2026.11/2026.11.30.png",
-      "selectedTheme": "Independence Day",
-      "selectedMotif": "maritimeFlags",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 26,
-        "jitter": 4.674,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 6,
-        "colorPenalty": 39,
-        "finalScore": 16.674
-      },
-      "discardedCount": 7
-    },
     {
       "date": "2026-12-01",
       "output": "output/2026/2026.12/2026.12.01.png",
@@ -147,6 +129,24 @@
         "finalScore": -19.554
       },
       "discardedCount": 1
+    },
+    {
+      "date": "2026-12-08",
+      "output": "output/2026/2026.12/2026.12.08.png",
+      "selectedTheme": "Mother's Day",
+      "selectedMotif": "aurora",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 61,
+        "popularity": 26,
+        "jitter": 5.01,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 8.01
+      },
+      "discardedCount": 7
     }
   ],
   "skipped": [],

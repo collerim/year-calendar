@@ -1,45 +1,9 @@
 {
-  "generatedAt": "2026-12-02T13:47:34.747Z",
-  "baseDate": "2026-12-02",
-  "ensuredThrough": "2026-12-09",
+  "generatedAt": "2026-12-03T18:00:44.149Z",
+  "baseDate": "2026-12-04",
+  "ensuredThrough": "2026-12-11",
   "today": "output/today.png",
   "generated": [
-    {
-      "date": "2026-12-02",
-      "output": "output/2026/2026.12/2026.12.02.png",
-      "selectedTheme": "十二月夜潮",
-      "selectedMotif": "moonOrbit",
-      "contentSource": "seasonal",
-      "selectedScoreBreakdown": {
-        "basePriority": 29.5,
-        "popularity": 0,
-        "jitter": 4.843,
-        "motifPenalty": 0,
-        "culturalPenalty": 0,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 32,
-        "finalScore": 2.343
-      },
-      "discardedCount": 11
-    },
-    {
-      "date": "2026-12-03",
-      "output": "output/2026/2026.12/2026.12.03.png",
-      "selectedTheme": "San Francisco Javier",
-      "selectedMotif": "wovenPattern",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 62,
-        "popularity": 8,
-        "jitter": 3.996,
-        "motifPenalty": 7,
-        "culturalPenalty": 30,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 16,
-        "finalScore": 20.996
-      },
-      "discardedCount": 1
-    },
     {
       "date": "2026-12-04",
       "output": "output/2026/2026.12/2026.12.04.png",
@@ -145,6 +109,42 @@
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
         "finalScore": -3.569
+      },
+      "discardedCount": 2
+    },
+    {
+      "date": "2026-12-10",
+      "output": "output/2026/2026.12/2026.12.10.png",
+      "selectedTheme": "Human Rights Day",
+      "selectedMotif": "doveGarland",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 65,
+        "popularity": 14,
+        "jitter": 4.208,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -0.792
+      },
+      "discardedCount": 3
+    },
+    {
+      "date": "2026-12-11",
+      "output": "output/2026/2026.12/2026.12.11.png",
+      "selectedTheme": "International Mountain Day",
+      "selectedMotif": "mountainFlags",
+      "contentSource": "curated",
+      "selectedScoreBreakdown": {
+        "basePriority": 68,
+        "popularity": 14,
+        "jitter": 4.104,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 2.104
       },
       "discardedCount": 2
     }

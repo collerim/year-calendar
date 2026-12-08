@@ -5,10 +5,31 @@ This document collects the operational notes for keeping the wallpaper automatio
 ## Daily Wallpaper Output
 
 - `output/` is generated locally by render commands but is ignored on `main`.
-- `npm run render` generates today's wallpaper, the next 7 days, archived output images, discarded draft candidates, and `output/render-summary.json`.
+- `npm run render` generates the target date's wallpaper (one day ahead of the run), the following 7 days, archived output images, discarded draft candidates, and `output/render-summary.json`. `output/today.png` always holds the next-day wallpaper so the morning device fetch gets a complete image.
 - The gold payday marker ends after July 25, 2026; later 25th days use the ordinary past/today/future styling.
 - `data/theme-history.json` tracks recent motif choices so generated wallpapers avoid repeating the same visual language too often. It is ignored on `main` and persisted on `generated-wallpapers`.
 - Current and archived wallpaper output is kept on the `generated-wallpapers` branch, which should be configured as the GitHub Pages publishing branch.
+
+## Render date selection
+
+The daily workflow is scheduled for 06:30 China time (`cron: 30 22 * * *` in UTC)
+and renders one day ahead. That gives the morning device fetch nearly 24 hours of
+slack, because GitHub Actions often starts scheduled jobs hours late.
+
+- The target date is computed from the most recent 22:30 UTC **slot**, not the actual
+  start time: `scheduledRenderTargetWindow()` in `render-window.js` takes the latest
+  slot not after `now` and adds two days. A run delayed into the next calendar day
+  still resolves to the same target as long as the delay stays under 24 hours.
+- `resolveRenderTarget()` picks `max(scheduled target, last successful target + 1)`.
+  The `+1` keeps the sequence continuous; the scheduled floor prevents permanent
+  lag after a failed run (that date is skipped rather than backfilled).
+- `resolve-render-date.js` reads the last successful target from
+  `output/render-summary.json` on the `generated-wallpapers` branch. Only runs that
+  reach `publish-archive` update it, so failed runs cannot poison the state.
+- `workflow_dispatch` accepts an optional `date`, restricted to one day either side
+  of the scheduled target. Do not use it to jump far into the future.
+- The `test` and refresh workflows use `renderTargetWindow()` (actual Shanghai date
+  + 1) instead. They stay independent of the scheduled-run state on purpose.
 
 ## Holiday Cache
 

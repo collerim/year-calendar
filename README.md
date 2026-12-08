@@ -2,7 +2,7 @@
 
 An automated year-calendar wallpaper generator for iPhone Air. The project builds a dark illustrated calendar wallpaper every day and picks the most visually interesting holiday or cultural observance for that date.
 
-GitHub Actions handles the routine work: refreshing the rolling holiday cache, rendering today's wallpaper, generating the next 7 days, and keeping wallpaper output plus motif history in the generated archive branch.
+GitHub Actions handles the routine work: refreshing the rolling holiday cache, rendering tomorrow's wallpaper ahead of the morning device fetch, generating the following 7 days, and keeping wallpaper output plus motif history in the generated archive branch.
 
 ## How It Works
 
@@ -20,7 +20,7 @@ The visual system uses reusable motif rules instead of hand-drawing every holida
 ## Automation
 
 - `refresh-holidays` keeps `data/holiday-cache.js` updated as a rolling future window.
-- `render` creates `output/today.png`, archives the next 7 days, and saves discarded candidate drafts.
+- `render` creates `output/today.png` for the target date (one day ahead) and archives that date plus the next 7 days; discarded candidate drafts are saved too. Despite its name, `today.png` holds the next-day wallpaper so an early-morning fetch always has a complete image.
 - Generated image output is ignored on `main`.
 - Current and archived wallpaper output, render summaries, discarded drafts, and motif history are kept on the `generated-wallpapers` branch, which is the GitHub Pages publishing branch.
 
@@ -45,10 +45,21 @@ For the maintainer-oriented checklist, see [docs/maintenance.md](docs/maintenanc
 
 ### Content Coverage Windows
 
-Daily generation reports content gaps for today through today + 7 days, inclusive (8 dates).
-`render-window.js` defines the lookahead shared by rendering and coverage checking.
-The workflow pins one Shanghai calendar date for both steps. Cache refresh retains
-its 90-day horizon and 14-day refresh threshold, with the render lookahead as a minimum.
+Daily generation reports content gaps for the target date through target + 7 days,
+inclusive (8 dates). The target is the next Shanghai calendar day, so a run at 06:30
+produces the wallpaper for the following morning. `render-window.js` defines the
+lookahead shared by rendering and coverage checking, and pins one target date for
+both steps. Cache refresh retains its 90-day horizon and 14-day refresh threshold,
+with the render lookahead as a minimum.
+
+For scheduled runs the target is derived from the most recent 22:30 UTC slot plus
+two days, not from the actual start time, so GitHub's scheduling delay cannot shift
+the date. The final target is `max(scheduled target, last successful target + 1)`
+to avoid falling permanently behind after a failed run; the last successful target
+is read from `output/render-summary.json` on the `generated-wallpapers` branch. The
+`workflow_dispatch` `date` input is limited to one day either side of the scheduled
+target so a manual run cannot pollute the sequence. See `docs/maintenance.md` for
+the full selection rules.
 
 ```bash
 # Non-blocking content report with strict provider checks; omit --date to use today in Shanghai.

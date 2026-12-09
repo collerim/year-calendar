@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-12-08T08:14:12.490Z",
-  "baseDate": "2026-12-09",
-  "ensuredThrough": "2026-12-16",
-  "today": "output/today.png",
+  "generatedAt": "2026-12-09T06:58:10.386Z",
+  "baseDate": "2026-12-10",
+  "ensuredThrough": "2026-12-17",
   "generated": [
-    {
-      "date": "2026-12-09",
-      "output": "output/2026/2026.12/2026.12.09.png",
-      "selectedTheme": "Independence Day",
-      "selectedMotif": "cityParade",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 69,
-        "popularity": 26,
-        "jitter": 5.431,
-        "motifPenalty": 20,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -3.569
-      },
-      "discardedCount": 2
-    },
     {
       "date": "2026-12-10",
       "output": "output/2026/2026.12/2026.12.10.png",
@@ -147,6 +128,24 @@
         "finalScore": 31.996
       },
       "discardedCount": 3
+    },
+    {
+      "date": "2026-12-17",
+      "output": "output/2026/2026.12/2026.12.17.png",
+      "selectedTheme": "Bhutan National Day",
+      "selectedMotif": "mountainFlags",
+      "contentSource": "curated",
+      "selectedScoreBreakdown": {
+        "basePriority": 82,
+        "popularity": 26,
+        "jitter": 5.01,
+        "motifPenalty": 7,
+        "culturalPenalty": 28,
+        "holidayFamilyPenalty": 8,
+        "colorPenalty": 42,
+        "finalScore": 28.01
+      },
+      "discardedCount": 2
     }
   ],
   "skipped": [],

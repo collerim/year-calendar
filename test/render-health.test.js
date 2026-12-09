@@ -36,14 +36,23 @@ function render({ covered = false, providerFailed = false, browserFailed = false
     fs.writeFileSync(path.join(dir, "data/holiday-content.js"), `globalThis.YearCalendarHolidayContent = ${JSON.stringify({ entries: covered ? [{ keys: ["Unseen day"], description: "Copy" }] : [] })};`);
     fs.writeFileSync(path.join(dir, "data/holiday-intros.js"), 'globalThis.YearCalendarHolidayIntros = {};');
     const result = spawnSync(process.execPath, ["render.js", "--date", "2026-09-20"], { cwd: dir, encoding: "utf8", env: { ...process.env, PUPPETEER_EXECUTABLE_PATH: "", THEME_HISTORY_FILE: path.join(dir, "history.json") } });
-    return { result, summary: JSON.parse(fs.readFileSync(path.join(dir, "output/render-summary.json"))) };
+    const summary = JSON.parse(fs.readFileSync(path.join(dir, "output/render-summary.json")));
+    return {
+      result,
+      summary,
+      hasTodayAlias: fs.existsSync(path.join(dir, "output/today.png")),
+      hasBaseDateArchive: fs.existsSync(path.join(dir, "output/2026/2026.09/2026.09.20.png"))
+    };
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 
 test("successful render summary preserves consumers and reports complete/degraded content", () => {
   for (const covered of [true, false]) {
-    const { result, summary } = render({ covered });
+    const { result, summary, hasTodayAlias, hasBaseDateArchive } = render({ covered });
     assert.equal(result.status, 0, result.stderr);
+    assert.equal(hasTodayAlias, false);
+    assert.equal(hasBaseDateArchive, true);
+    assert.equal(summary.today, undefined);
     assert.equal(summary.generated.length, 8);
     assert.equal(summary.health.render.status, "complete");
     assert.equal(summary.health.providers.status, "complete");

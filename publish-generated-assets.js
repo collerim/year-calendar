@@ -117,6 +117,8 @@ function publishArchive() {
   restoreLegacyArchiveIfNeeded();
 
   copyDirectoryContents("output", path.join(ASSET_WORKTREE, "output"));
+  // The date-based shortcut no longer uses this alias; drop it from the asset branch.
+  fs.rmSync(path.join(ASSET_WORKTREE, "output", "today.png"), { force: true });
   fs.mkdirSync(path.join(ASSET_WORKTREE, "data"), { recursive: true });
   fs.copyFileSync(THEME_HISTORY_FILE, path.join(ASSET_WORKTREE, THEME_HISTORY_FILE));
   copyDirectoryContents("drafts", path.join(ASSET_WORKTREE, "drafts"));

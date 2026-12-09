@@ -20,7 +20,8 @@ The visual system uses reusable motif rules instead of hand-drawing every holida
 ## Automation
 
 - `refresh-holidays` keeps `data/holiday-cache.js` updated as a rolling future window.
-- `render` creates `output/today.png` for the target date (one day ahead) and archives that date plus the next 7 days; discarded candidate drafts are saved too. Despite its name, `today.png` holds the next-day wallpaper so an early-morning fetch always has a complete image.
+- `render` creates the target date's wallpaper (one day ahead) and archives that date plus the next 7 days under `output/<year>/<year.month>/`; discarded candidate drafts are saved too.
+- The iPhone Shortcut resolves the current date on the device and fetches that date's archived PNG from `generated-wallpapers`. There is no shared `today.png` alias, so each device gets the wallpaper for its own date.
 - Generated image output is ignored on `main`.
 - Current and archived wallpaper output, render summaries, discarded drafts, and motif history are kept on the `generated-wallpapers` branch, which is the GitHub Pages publishing branch.
 

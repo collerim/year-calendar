@@ -5,7 +5,7 @@ This document collects the operational notes for keeping the wallpaper automatio
 ## Daily Wallpaper Output
 
 - `output/` is generated locally by render commands but is ignored on `main`.
-- `npm run render` generates the target date's wallpaper (one day ahead of the run), the following 7 days, archived output images, discarded draft candidates, and `output/render-summary.json`. `output/today.png` always holds the next-day wallpaper so the morning device fetch gets a complete image.
+- `npm run render` generates the target date's wallpaper (one day ahead of the run), the following 7 days, archived output images, discarded draft candidates, and `output/render-summary.json`. Wallpapers are stored by date under `output/<year>/<year.month>/`; the device shortcut fetches its own current date's file, so no `today.png` alias is generated.
 - The gold payday marker ends after July 25, 2026; later 25th days use the ordinary past/today/future styling.
 - `data/theme-history.json` tracks recent motif choices so generated wallpapers avoid repeating the same visual language too often. It is ignored on `main` and persisted on `generated-wallpapers`.
 - Current and archived wallpaper output is kept on the `generated-wallpapers` branch, which should be configured as the GitHub Pages publishing branch.

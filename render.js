@@ -12,7 +12,6 @@ const OUTPUT_ROOT = "output";
 const DRAFT_ROOT = "drafts";
 const DATA_ROOT = "data";
 const THEME_HISTORY_FILE = process.env.THEME_HISTORY_FILE || path.join(DATA_ROOT, "theme-history.json");
-const TODAY_OUTPUT = path.join(OUTPUT_ROOT, "today.png");
 const RENDER_SUMMARY_FILE = path.join(OUTPUT_ROOT, "render-summary.json");
 const HTML_ENTRY = path.resolve("index.html");
 const HTML_URL = pathToFileURL(HTML_ENTRY).href;
@@ -417,19 +416,13 @@ try {
     await browser.close();
   }
 
-  const todayArchive = archivePathForDate(baseDate);
-  if (fs.existsSync(todayArchive)) {
-    fs.copyFileSync(todayArchive, TODAY_OUTPUT);
-  }
-
   writeThemeHistory(themeHistory, baseDate);
-  assertWallpaperOutput(TODAY_OUTPUT, "today wallpaper");
+  assertWallpaperOutput(archivePathForDate(baseDate), "base date wallpaper");
 
   const renderSummary = {
     generatedAt: new Date().toISOString(),
     baseDate: dateKey(baseDate),
     ensuredThrough: dateKey(addDays(baseDate, LOOKAHEAD_DAYS)),
-    today: TODAY_OUTPUT,
     generated,
     skipped,
     health: { render: { status: "complete" }, providers: coverage.providers, contentCoverage: coverage.contentCoverage },
@@ -446,7 +439,6 @@ try {
     console.log(`   -> ${item.date}: ${item.selectedTheme} / ${item.selectedMotif} (${item.discardedCount} discarded)`);
   }
   console.log(`   skipped existing: ${skipped.length}`);
-  console.log(`   today: ${TODAY_OUTPUT}`);
 
 } catch (error) {
   fs.writeFileSync(RENDER_SUMMARY_FILE, `${JSON.stringify({

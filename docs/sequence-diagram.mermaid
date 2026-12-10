@@ -1,0 +1,28 @@
+sequenceDiagram
+  autonumber
+  participant N as render.js (Node)
+  participant P as index.html (file://)
+  participant F as FontFaceSet
+  participant C as Canvas 2D
+
+  N->>N: await import("./data/font-config.js")<br/>读取 globalThis.YearCalendarFontConfig
+  N->>N: fs.existsSync(config.file) → 缺失则 warn
+  N->>P: page.goto("index.html?date=…&themeRank=N")
+  P->>P: 解析 data/font-config.js + font-stack.js<br/>→ globalThis.YearCalendarFonts
+  P->>P: installCustomFontFace()<br/>注入 @font-face { src:url("fonts/x.woff2") }
+  P->>F: document.fonts.load('16px "YearCalendarCustom"', sample)
+  F-->>P: resolve(1 个 FontFace) / reject(NetworkError)
+  P->>F: document.fonts.ready
+  P->>P: document.fonts.check(...) → status = custom | fallback
+  Note over P,C: ★ 闸门：此刻 ctx.font 一定是自定义字体（或明确降级）
+  P->>C: drawDailyThemeBackground(ctx, theme, W, H)
+  P->>C: YearCalendarRenderer.drawYearCalendar(ctx, model)
+  P->>C: YearCalendarRenderer.drawYearProgress(ctx, model)
+  P->>C: drawThemeCaption(ctx, theme, x, y)
+  C->>C: drawFittedText → ctx.font = size px stack<br/>ctx.measureText 自适应缩字（度量与渲染同源）
+  P->>P: canvas.toDataURL("image/png")
+  P->>P: document.body.innerHTML = img element
+  N->>P: waitForSelector("img", 15s) 天然兼容
+  N->>P: waitForFunction(img.complete && naturalWidth > 0)
+  N->>N: page.$eval("img") → PNG → output/YYYY/YYYY.MM/YYYY.MM.DD.png
+  N->>N: 读取 __YEAR_CALENDAR_RENDER_INFO.font → render-summary.json

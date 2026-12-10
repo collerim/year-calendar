@@ -1,0 +1,46 @@
+classDiagram
+  class YearCalendarFontConfig {
+    +boolean enabled
+    +string family
+    +string file
+    +string format
+    +string fallbackStack
+    +string calendarStack
+  }
+
+  class YearCalendarFonts {
+    +boolean enabled
+    +string family
+    +string themeStack
+    +string calendarStack
+    +string file
+  }
+
+  class ThemePaletteModule {
+    +string FONT_STACK
+  }
+
+  class CalendarRendererModule {
+    +Object YEAR_CALENDAR_RENDER_STYLE
+    +string fontStack
+  }
+
+  class FontFaceSet {
+    +load(spec, text) Promise
+    +check(spec, text) boolean
+    +Promise ready
+    +string status
+  }
+
+  class CanvasContext {
+    +string font
+    +fillText(text, x, y)
+    +measureText(text) TextMetrics
+  }
+
+  YearCalendarFontConfig ..> YearCalendarFonts : resolveCalendarFonts()
+  YearCalendarFonts ..> ThemePaletteModule : themeStack（隔离加载时回退字面量）
+  YearCalendarFonts ..> CalendarRendererModule : calendarStack（隔离加载时回退 -apple-system）
+  ThemePaletteModule ..> CanvasContext : ctx.font
+  CalendarRendererModule ..> CanvasContext : ctx.font
+  FontFaceSet ..> CanvasContext : 就绪后才允许落笔

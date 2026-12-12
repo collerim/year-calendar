@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:44:16.601Z",
-  "baseDate": "2026-12-12",
-  "ensuredThrough": "2026-12-19",
+  "generatedAt": "2026-12-12T11:58:59.174Z",
+  "baseDate": "2026-12-13",
+  "ensuredThrough": "2026-12-20",
   "generated": [
-    {
-      "date": "2026-12-12",
-      "output": "output/2026/2026.12/2026.12.12.png",
-      "selectedTheme": "Jamhuri Day",
-      "selectedMotif": "wovenPattern",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 65,
-        "popularity": 14,
-        "jitter": 2.308,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -2.692
-      },
-      "discardedCount": 0
-    },
     {
       "date": "2026-12-13",
       "output": "output/2026/2026.12/2026.12.13.png",
@@ -146,6 +128,24 @@
         "finalScore": -7.092
       },
       "discardedCount": 11
+    },
+    {
+      "date": "2026-12-20",
+      "output": "output/2026/2026.12/2026.12.20.png",
+      "selectedTheme": "Abolition of slavery",
+      "selectedMotif": "wovenPattern",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 65,
+        "popularity": 8,
+        "jitter": 4.381,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -6.619
+      },
+      "discardedCount": 0
     }
   ],
   "skipped": [],

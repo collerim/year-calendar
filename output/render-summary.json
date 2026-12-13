@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-12T11:58:59.174Z",
-  "baseDate": "2026-12-13",
-  "ensuredThrough": "2026-12-20",
+  "generatedAt": "2026-12-13T09:46:28.542Z",
+  "baseDate": "2026-12-14",
+  "ensuredThrough": "2026-12-21",
   "generated": [
-    {
-      "date": "2026-12-13",
-      "output": "output/2026/2026.12/2026.12.13.png",
-      "selectedTheme": "National day",
-      "selectedMotif": "stainedGlass",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 26,
-        "jitter": 1.86,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 16.86
-      },
-      "discardedCount": 3
-    },
     {
       "date": "2026-12-14",
       "output": "output/2026/2026.12/2026.12.14.png",
@@ -146,6 +128,24 @@
         "finalScore": -6.619
       },
       "discardedCount": 0
+    },
+    {
+      "date": "2026-12-21",
+      "output": "output/2026/2026.12/2026.12.21.png",
+      "selectedTheme": "São Tomé Day",
+      "selectedMotif": "sunRibbons",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 61,
+        "popularity": 14,
+        "jitter": 2.019,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -6.981
+      },
+      "discardedCount": 2
     }
   ],
   "skipped": [],
@@ -170,11 +170,31 @@
       "generatedAt": "2026-11-01T20:35:20.452Z"
     },
     "contentCoverage": {
-      "status": "complete",
-      "missingCount": 0,
+      "status": "degraded",
+      "missingCount": 1,
       "legacyOnlyCount": 0
     }
   },
-  "contentGaps": [],
+  "contentGaps": [
+    {
+      "key": "pa|national day of mourning",
+      "title": "National Day of Mourning",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "dates": [
+        "2026-12-21"
+      ],
+      "localNames": [
+        "Día de Duelo Nacional"
+      ],
+      "typeLabels": [
+        "公众节日"
+      ]
+    }
+  ],
   "legacyOnly": []
 }

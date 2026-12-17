@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-16T09:58:24.390Z",
-  "baseDate": "2026-12-17",
-  "ensuredThrough": "2026-12-24",
+  "generatedAt": "2026-12-17T02:41:36.147Z",
+  "baseDate": "2026-12-18",
+  "ensuredThrough": "2026-12-25",
   "generated": [
-    {
-      "date": "2026-12-17",
-      "output": "output/2026/2026.12/2026.12.17.png",
-      "selectedTheme": "Bhutan National Day",
-      "selectedMotif": "mountainFlags",
-      "contentSource": "curated",
-      "selectedScoreBreakdown": {
-        "basePriority": 82,
-        "popularity": 26,
-        "jitter": 5.01,
-        "motifPenalty": 7,
-        "culturalPenalty": 28,
-        "holidayFamilyPenalty": 8,
-        "colorPenalty": 42,
-        "finalScore": 28.01
-      },
-      "discardedCount": 2
-    },
     {
       "date": "2026-12-18",
       "output": "output/2026/2026.12/2026.12.18.png",
@@ -144,6 +126,24 @@
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
         "finalScore": 66.956
+      },
+      "discardedCount": 8
+    },
+    {
+      "date": "2026-12-25",
+      "output": "output/2026/2026.12/2026.12.25.png",
+      "selectedTheme": "Christmas Day",
+      "selectedMotif": "lotusMandala",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 73,
+        "popularity": 36,
+        "jitter": 1.967,
+        "motifPenalty": 0,
+        "culturalPenalty": 32,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 36.967
       },
       "discardedCount": 8
     }

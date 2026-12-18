@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-17T02:41:36.147Z",
-  "baseDate": "2026-12-18",
-  "ensuredThrough": "2026-12-25",
+  "generatedAt": "2026-12-18T01:41:52.188Z",
+  "baseDate": "2026-12-19",
+  "ensuredThrough": "2026-12-26",
   "generated": [
-    {
-      "date": "2026-12-18",
-      "output": "output/2026/2026.12/2026.12.18.png",
-      "selectedTheme": "Nigerien Republic Day",
-      "selectedMotif": "cityParade",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 26,
-        "jitter": 2.885,
-        "motifPenalty": 28,
-        "culturalPenalty": 35,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -3.115
-      },
-      "discardedCount": 1
-    },
     {
       "date": "2026-12-19",
       "output": "output/2026/2026.12/2026.12.19.png",
@@ -146,6 +128,24 @@
         "finalScore": 36.967
       },
       "discardedCount": 8
+    },
+    {
+      "date": "2026-12-26",
+      "output": "output/2026/2026.12/2026.12.26.png",
+      "selectedTheme": "New Year's Eve",
+      "selectedMotif": "fireworks",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 69,
+        "popularity": 34,
+        "jitter": 5.347,
+        "motifPenalty": 0,
+        "culturalPenalty": 24,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 42.347
+      },
+      "discardedCount": 7
     }
   ],
   "skipped": [],

@@ -70,13 +70,15 @@ const calendarModel = YearCalendarLayout.createYearCalendarModel(today);
 const rankedThemes = ThemeEngine.rankDailyThemes(today, { avoidMotifs, recentThemes });
 const selectedThemeEntry = rankedThemes[Math.min(requestedThemeRank, rankedThemes.length - 1)];
 const dailyTheme = selectedThemeEntry.theme;
+const composition = ThemeEngineInternals.compositionForDate(dailyTheme, today);
 window.__YEAR_CALENDAR_RENDER_INFO = {
   date: params.get("date"),
   selectedRank: selectedThemeEntry.rank,
   selectedTheme: selectedThemeEntry.theme,
+  composition,
   candidates: rankedThemes
 };
-drawDailyThemeBackground(ctx, dailyTheme, WIDTH, HEIGHT);
+drawDailyThemeBackground(ctx, dailyTheme, WIDTH, HEIGHT, composition);
 
 /* ================== 绘制日历 ================== */
 YearCalendarRenderer.drawYearCalendar(ctx, calendarModel);

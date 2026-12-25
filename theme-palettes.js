@@ -3,7 +3,7 @@
 const THEME_CONFIG = {
   text: "#d7d7db",
   mutedText: "#8e8e93",
-  overlay: "rgba(5,5,6,0.34)"
+  overlay: "rgba(5,5,6,0.20)"
 };
 
 const FONT_STACK = "\"Noto Sans CJK SC\", \"Noto Sans SC\", \"Noto Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif";

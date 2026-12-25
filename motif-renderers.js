@@ -50,11 +50,30 @@ const THEME_DECORATION_RENDERERS = Object.freeze({
   aurora: drawAurora
 });
 
-function drawThemeDecorations(ctx, theme, width, height) {
+function drawThemeDecorations(ctx, theme, width, height, composition = null) {
+  const comp = composition || {};
   const renderer = THEME_DECORATION_RENDERERS[theme.motif] || THEME_DECORATION_RENDERERS.aurora;
+  const motifVariant = comp.motifVariant ?? 0;
+  ctx.save();
+  applyCompositionTransform(ctx, width, height, comp.layout ?? 0);
+  ctx.translate(motifVariant % 2 === 0 ? 24 : -24, motifVariant < 2 ? 36 : -36);
   renderer(ctx, theme, width, height);
+  ctx.restore();
   drawCulturalIllustration(ctx, theme, width, height);
-  drawSemanticOrnaments(ctx, theme, width, height);
+  drawSemanticOrnaments(ctx, theme, width, height, comp.ornamentVariant ?? themeVariant(theme, 9));
+}
+
+function applyCompositionTransform(ctx, width, height, layout) {
+  if (layout === 1) {
+    ctx.translate(width, 0);
+    ctx.scale(-1, 1);
+  } else if (layout === 2) {
+    ctx.translate(0, height);
+    ctx.scale(1, -1);
+  } else if (layout === 3) {
+    ctx.translate(width, height);
+    ctx.rotate(Math.PI);
+  }
 }
 
 globalThis.YearCalendarMotifRenderers = {

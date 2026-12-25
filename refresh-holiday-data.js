@@ -503,7 +503,7 @@ function datesForHolidayRange(startKey, endKey, minDate, maxDate) {
   return dates;
 }
 
-function selectMotif(holiday, country) {
+function primaryMotifForHoliday(holiday, country) {
   const text = `${holiday.name} ${holiday.localName} ${country.name}`.toLowerCase();
   if (/dragon boat|lunar|spring festival|chinese new year|tết|tet|seollal|chuseok|duanwu|boat festival/.test(text)) return "dragonDance";
   if (/science|space|astronomy|cosmos|technology|research|pi day/.test(text)) return "cosmicObservatory";
@@ -542,10 +542,84 @@ function selectMotif(holiday, country) {
   return country.affinity >= 20 ? "sunRibbons" : "wovenPattern";
 }
 
+// Semantically related motifs used for deterministic per-date rotation.
+// A fixed holiday can therefore receive a different but still fitting visual
+// language from year to year without changing its title or description.
+const HOLIDAY_MOTIF_ROTATION = {
+  grain: ["harvestSheaves", "teaSteam", "marketBanners", "sunRibbons", "wovenPattern"],
+  waterFlowers: ["rainGarden", "maritimeFlags", "oceanCompass", "tropicalBloom", "petals"],
+  marigold: ["ancestralTable", "candle", "carnivalMasks", "lotusMandala", "petals"],
+  clover: ["springBuds", "gardenGate", "petals", "oliveBranches", "sunRibbons"],
+  mountainFlags: ["aurora", "cityParade", "gardenGate", "paperCut", "oceanCompass"],
+  tanabata: ["starfield", "moonOrbit", "paperKites", "cosmicObservatory", "lanterns"],
+  tricolor: ["cityParade", "streamers", "laurelTorch", "maritimeFlags", "paperCut"],
+  pumpkin: ["candle", "fireworks", "starfield", "moonOrbit", "carnivalMasks"],
+  snow: ["candle", "teaSteam", "aurora", "starfield", "lanterns"],
+  springBuds: ["petals", "gardenGate", "rainGarden", "paperKites", "waterFlowers"],
+  sunRibbons: ["streamers", "fireworks", "paperKites", "sportsMedals", "marketBanners"],
+  fireworks: ["lanterns", "starfield", "cityParade", "musicWaves", "aurora", "candle"],
+  petals: ["springBuds", "gardenGate", "lotusMandala", "waterFlowers", "oliveBranches"],
+  candle: ["doveGarland", "lanterns", "stainedGlass", "teaSteam", "snow"],
+  streamers: ["cityParade", "marketBanners", "carnivalMasks", "musicWaves", "sunRibbons"],
+  starfield: ["cosmicObservatory", "moonOrbit", "aurora", "tanabata", "crescentLantern"],
+  aurora: ["starfield", "snow", "mountainFlags", "cosmicObservatory", "moonOrbit"],
+  lanterns: ["crescentLantern", "fireworks", "dragonDance", "candle", "starfield"],
+  paperKites: ["sunRibbons", "streamers", "rainGarden", "starfield", "springBuds"],
+  wovenPattern: ["folkEmbroidery", "paperCut", "bookPress", "marketBanners", "grain"],
+  moonOrbit: ["starfield", "crescentLantern", "cosmicObservatory", "lanterns", "tanabata"],
+  rainGarden: ["waterFlowers", "gardenGate", "springBuds", "oceanCompass", "paperKites"],
+  harvestSheaves: ["grain", "marketBanners", "sunRibbons", "oliveBranches", "folkEmbroidery"],
+  paperCut: ["dragonDance", "folkEmbroidery", "lanterns", "cityParade", "tricolor"],
+  teaSteam: ["candle", "grain", "lanterns", "snow", "bookPress"],
+  dragonDance: ["lanterns", "paperCut", "carnivalMasks", "fireworks", "marketBanners"],
+  crescentLantern: ["lanterns", "starfield", "moonOrbit", "desertGeometry", "stainedGlass"],
+  lotusMandala: ["templeBells", "petals", "stainedGlass", "folkEmbroidery", "candle"],
+  templeBells: ["stainedGlass", "lotusMandala", "candle", "ancestralTable", "crescentLantern"],
+  carnivalMasks: ["streamers", "musicWaves", "cityParade", "marketBanners", "dragonDance"],
+  folkEmbroidery: ["wovenPattern", "paperCut", "oliveBranches", "mountainFlags", "marketBanners"],
+  cityParade: ["streamers", "tricolor", "fireworks", "laurelTorch", "sportsMedals"],
+  maritimeFlags: ["oceanCompass", "waterFlowers", "tropicalBloom", "rainGarden", "cityParade"],
+  desertGeometry: ["crescentLantern", "grain", "sunRibbons", "wovenPattern", "starfield"],
+  tropicalBloom: ["waterFlowers", "gardenGate", "maritimeFlags", "springBuds", "petals"],
+  oliveBranches: ["doveGarland", "laurelTorch", "gardenGate", "bookPress", "springBuds"],
+  laurelTorch: ["cityParade", "oliveBranches", "sportsMedals", "candle", "doveGarland"],
+  sportsMedals: ["cityParade", "laurelTorch", "sunRibbons", "streamers", "fireworks"],
+  bookPress: ["stainedGlass", "wovenPattern", "teaSteam", "oliveBranches", "starfield"],
+  marketBanners: ["streamers", "carnivalMasks", "grain", "lanterns", "paperKites"],
+  ancestralTable: ["marigold", "candle", "doveGarland", "templeBells", "petals"],
+  doveGarland: ["candle", "oliveBranches", "laurelTorch", "petals", "stainedGlass"],
+  stainedGlass: ["templeBells", "candle", "lotusMandala", "starfield", "bookPress"],
+  musicWaves: ["streamers", "carnivalMasks", "cityParade", "starfield", "lanterns"],
+  cosmicObservatory: ["starfield", "moonOrbit", "aurora", "tanabata", "paperKites"],
+  gardenGate: ["springBuds", "rainGarden", "petals", "tropicalBloom", "oliveBranches"],
+  oceanCompass: ["maritimeFlags", "waterFlowers", "rainGarden", "paperKites", "mountainFlags"]
+};
+
+function rotatingMotifHash(text) {
+  let hash = 2166136261;
+  for (let i = 0; i < text.length; i++) {
+    hash ^= text.charCodeAt(i);
+    hash = Math.imul(hash, 16777619) >>> 0;
+  }
+  return hash;
+}
+
+function selectMotif(holiday, country, date = null) {
+  const text = `${holiday.name} ${holiday.localName} ${country.name}`.toLowerCase();
+  let primary = primaryMotifForHoliday(holiday, country);
+  // Ordering in primaryMotifForHoliday can shadow later, more specific rules.
+  if (/muertos|day of the dead|all souls/.test(text)) primary = "marigold";
+  if (!date) return primary;
+  const alternatives = HOLIDAY_MOTIF_ROTATION[primary] || [];
+  const pool = [primary, primary, ...alternatives];
+  const key = `${dateKey(date)}|${holiday.name}|${holiday.localName || ""}|${country.code}|${primary}`;
+  return pool[rotatingMotifHash(key) % pool.length];
+}
+
 function visualScore(holiday) {
   const text = `${holiday.name} ${holiday.localName}`.toLowerCase();
   let score = 0;
-  if (/christmas|new year|independence|national|republic|constitution|bastille|songkran|dragon boat|mid-autumn|halloween|thanksgiving|lantern/.test(text)) score += 24;
+  if (/christmas|new year|independence|national|republic|constitution|bastille|songkran|dragon boat|mid-autumn|halloween|thanksgiving|lantern/.test(text)) score += 14;
   if (/day$|festival|fest|fiesta|fete|celebration/.test(text)) score += 10;
   if (/observed|substitute|bridge|bank holiday/.test(text)) score -= 16;
   if (/good friday|easter|all saints|memorial|remembrance|tomb/.test(text)) score += 8;
@@ -679,8 +753,8 @@ function captionForHoliday(holiday, country) {
   return `${holiday.name} · ${phrase}`;
 }
 
-function themeForHoliday(holiday, country, score) {
-  const motif = selectMotif(holiday, country);
+function themeForHoliday(holiday, country, score, date = null) {
+  const motif = selectMotif(holiday, country, date);
   const text = `${holiday.name} ${holiday.localName}`.toLowerCase();
   const occasionPalette = OCCASION_PALETTES.find(([pattern]) => pattern.test(text))?.[1];
   const [gradient, accent, secondary] = occasionPalette || COUNTRY_PALETTES[country.code] || MOTIF_STYLES[motif] || MOTIF_STYLES.aurora;
@@ -706,7 +780,7 @@ function themeForHoliday(holiday, country, score) {
   });
 }
 
-function themeForOpenHoliday(holiday, country, score) {
+function themeForOpenHoliday(holiday, country, score, date = null) {
   const name = localizedText(holiday.name, "EN");
   const normalizedHoliday = {
     name,
@@ -714,7 +788,7 @@ function themeForOpenHoliday(holiday, country, score) {
     types: [holiday.type],
     global: Boolean(holiday.nationwide)
   };
-  const motif = selectMotif(normalizedHoliday, country);
+  const motif = selectMotif(normalizedHoliday, country, date);
   const text = `${name} ${country.name}`.toLowerCase();
   const occasionPalette = OCCASION_PALETTES.find(([pattern]) => pattern.test(text))?.[1];
   const [gradient, accent, secondary] = occasionPalette || COUNTRY_PALETTES[country.code] || MOTIF_STYLES[motif] || MOTIF_STYLES.aurora;
@@ -853,7 +927,7 @@ async function buildHolidayCache(options) {
       const date = dateFromKey(holiday.date);
       if (!date || !inRange(date, startDate, endDate)) continue;
       const score = scoreHoliday(holiday, result.country);
-      builder.addTheme(holiday.date, themeForHoliday(holiday, result.country, score));
+      builder.addTheme(holiday.date, themeForHoliday(holiday, result.country, score, date));
     }
   }
 
@@ -889,7 +963,7 @@ async function buildHolidayCache(options) {
         const score = scoreOpenHoliday(holiday, result.country);
         for (const date of datesForHolidayRange(holiday.startDate, holiday.endDate, startDate, endDate)) {
           const key = dateKey(date);
-          builder.addTheme(key, themeForOpenHoliday(holiday, result.country, score));
+          builder.addTheme(key, themeForOpenHoliday(holiday, result.country, score, date));
         }
       }
     }

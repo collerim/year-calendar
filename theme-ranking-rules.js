@@ -218,13 +218,13 @@ globalThis.ThemeRankingRules = (() => {
       const recentIndex = countries.lastIndexOf(countryCode);
       if (recentIndex !== -1) {
         const recency = countries.length - recentIndex;
-        penalty += [0, 26, 20, 14, 9, 6][recency] || 4;
+        penalty += [0, 34, 26, 18, 12, 8][recency] || 4;
       }
       const occurrences = countries.filter((code) => code === countryCode).length;
       penalty += Math.max(0, occurrences - 1) * 7;
     }
 
-    const clusterRecencyPenalty = [0, 16, 11, 7, 4];
+    const clusterRecencyPenalty = [0, 20, 14, 9, 5];
     for (let offset = 1; offset <= Math.min(4, recent.length); offset++) {
       const entry = recent[recent.length - offset];
       const overlap = culturalClusters(entry).filter((cluster) => clusters.includes(cluster));
@@ -233,7 +233,7 @@ globalThis.ThemeRankingRules = (() => {
       }
     }
 
-    return Math.min(42, penalty);
+    return Math.min(48, penalty);
   }
 
   function culturalClusters(theme = {}) {
@@ -310,7 +310,7 @@ globalThis.ThemeRankingRules = (() => {
       if (recentFamily !== currentFamily) continue;
 
       const offset = recent.length - index;
-      penalty += [0, 38, 24, 14, 8, 5][offset] || 4;
+      penalty += [0, 46, 30, 18, 10, 6][offset] || 4;
 
       const recentTitle = normalizeText(entry?.title || "");
       if (currentTitle && currentTitle === recentTitle) {
@@ -318,7 +318,7 @@ globalThis.ThemeRankingRules = (() => {
       }
     }
 
-    return Math.min(48, penalty);
+    return Math.min(56, penalty);
   }
 
   function colorDiversityPenalty(theme = {}, recentThemes = []) {

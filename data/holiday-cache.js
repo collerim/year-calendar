@@ -1287,7 +1287,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Antigua and Barbuda",
         "description": "纪念1981年脱离英国统治、安提瓜和巴布达独立。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -1298,8 +1298,7 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1319,7 +1318,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence of Cuenca",
         "caption": "Independence of Cuenca · Independencia de Cuenca",
         "description": "昆卡独立日纪念1820年厄瓜多尔昆卡脱离西班牙统治，城市庆典常连接游行、音乐和地方身份。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -1330,8 +1329,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1351,7 +1350,7 @@ window.YearCalendarHolidayCache = {
         "title": "Monday following All Saints' Day",
         "caption": "Monday following All Saints' Day · Spain",
         "description": "西班牙部分地区的诸圣日后星期一把墓园祭扫和家庭纪念延展为休息日，带有地方休假安排色彩。",
-        "motif": "stainedGlass",
+        "motif": "templeBells",
         "gradient": [
           "#211619",
           "#63362a",
@@ -1393,7 +1392,7 @@ window.YearCalendarHolidayCache = {
         "title": "All Saints' Day",
         "caption": "All Saints' Day · Monaco",
         "description": "诸圣节源自基督教传统，用来纪念圣徒，也常与献花、点烛、扫墓和追思逝者联系在一起。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -1403,10 +1402,11 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 67,
         "tags": [
-          "religious",
+          "literature",
+          "culture",
           "heritage",
-          "light",
-          "memorial"
+          "memorial",
+          "religious"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -1429,7 +1429,7 @@ window.YearCalendarHolidayCache = {
         "title": "All Souls' Day",
         "caption": "All Souls' Day · Guinea-Bissau",
         "description": "诸灵节延续基督教追思传统，许多地方会在这一天前往墓地、点烛或以家庭仪式纪念逝去的人。",
-        "motif": "ancestralTable",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#37304d",
@@ -1439,9 +1439,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 65,
         "tags": [
-          "remembrance",
-          "religious",
-          "light"
+          "memorial",
+          "light",
+          "winter",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1461,7 +1462,7 @@ window.YearCalendarHolidayCache = {
         "title": "All Souls' Day",
         "caption": "All Souls' Day · Día de los fieles difuntos",
         "description": "诸灵节延续基督教追思传统，许多地方会在这一天前往墓地、点烛或以家庭仪式纪念逝去的人。",
-        "motif": "ancestralTable",
+        "motif": "marigold",
         "gradient": [
           "#101827",
           "#37304d",
@@ -1471,9 +1472,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 56,
         "tags": [
-          "remembrance",
-          "religious",
-          "light"
+          "botanical",
+          "memorial",
+          "celebration",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1493,7 +1495,7 @@ window.YearCalendarHolidayCache = {
         "title": "Marlborough Anniversary Day",
         "caption": "Marlborough Anniversary Day · New Zealand",
         "description": "马尔堡周年纪念日是新西兰地方假日，纪念地区历史、地方身份和社区生活。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#101d34",
           "#293f5d",
@@ -1503,8 +1505,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1593,7 +1596,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Micronesia",
         "description": "纪念1986年结束托管、密克罗尼西亚独立。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -1604,8 +1607,8 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1657,7 +1660,7 @@ window.YearCalendarHolidayCache = {
         "title": "Melbourne Cup",
         "caption": "Melbourne Cup · Australia",
         "description": "围绕著名的赛马赛事展开，在维多利亚州尤其重要，与观赛、社交和节庆着装相连。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#101d34",
           "#263a54",
@@ -1667,8 +1670,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1688,7 +1692,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Justus",
         "caption": "St. Justus · Italy",
         "description": "圣尤斯图斯日纪念的里雅斯特守护圣人，意大利地方节庆中常与港城身份和教堂礼仪相连。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#10251f",
           "#4f2c31",
@@ -1698,8 +1702,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e65b5b",
         "priority": 62,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -1724,7 +1729,7 @@ window.YearCalendarHolidayCache = {
         "title": "Separation Day",
         "caption": "Separation Day · Separación de Panamá de Colombia",
         "description": "巴拿马分离日纪念1903年脱离哥伦比亚，是巴拿马独立月中最重要的国家纪念之一。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -1734,8 +1739,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1757,7 +1762,7 @@ window.YearCalendarHolidayCache = {
         "title": "Constitution Day",
         "caption": "Constitution Day · Tonga",
         "description": "纪念1875年宪法颁布，汤加由此确立君主立宪体制。",
-        "motif": "maritimeFlags",
+        "motif": "tropicalBloom",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -1767,10 +1772,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 73,
         "tags": [
-          "maritime",
+          "island",
+          "botanical",
           "water",
-          "civic",
-          "island"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1790,7 +1795,7 @@ window.YearCalendarHolidayCache = {
         "title": "Election Day",
         "caption": "Election Day · South Africa",
         "description": "全国选举投票日，公共假期安排方便选民前往投票站行使权利。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#10251f",
           "#1f415a",
@@ -1800,8 +1805,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 67,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1821,7 +1827,7 @@ window.YearCalendarHolidayCache = {
         "title": "Community Service Day",
         "caption": "Community Service Day · Dominica",
         "description": "多米尼克社区服务日鼓励居民为街区和公共空间出力，清洁、修缮等志愿行动体现互助与社区责任。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -1832,8 +1838,8 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1853,7 +1859,7 @@ window.YearCalendarHolidayCache = {
         "title": "Unity Day",
         "caption": "Unity Day · День народного единства",
         "description": "俄罗斯民族团结日纪念1612年民兵收复莫斯科的历史叙事，现代强调国家团结和公共身份。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -1864,8 +1870,7 @@ window.YearCalendarHolidayCache = {
         "priority": 61,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1918,7 +1923,7 @@ window.YearCalendarHolidayCache = {
         "title": "Citizenship Day",
         "caption": "Citizenship Day · Northern Mariana Islands",
         "description": "公民身份日纪念北马里亚纳群岛与美国政治关系中的身份转变，居民借此回顾自治共同体的历史。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -1928,10 +1933,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1953,7 +1956,7 @@ window.YearCalendarHolidayCache = {
         "title": "Thanksgiving Day",
         "caption": "Thanksgiving Day · Liberia",
         "description": "感恩节以感谢、收获和团聚为核心，常见习俗包括家庭餐桌、秋日食物和与亲友共度假日。",
-        "motif": "harvestSheaves",
+        "motif": "marketBanners",
         "gradient": [
           "#211916",
           "#604026",
@@ -1963,10 +1966,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 73,
         "tags": [
-          "botanical",
-          "harvest",
-          "seasonal",
-          "celebration"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -1986,7 +1988,7 @@ window.YearCalendarHolidayCache = {
         "title": "Consolidation of the Separation Day",
         "caption": "Consolidation of the Separation Day · Consolidación de la Separación de Panamá de Colombia",
         "description": "巴拿马的公众节日，当地公共日历上的休息日，常见家庭团聚与社区活动。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -1996,8 +1998,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2019,7 +2022,7 @@ window.YearCalendarHolidayCache = {
         "title": "Constitution Day",
         "caption": "Constitution Day · Día de la Constitución",
         "description": "纪念1844年宪法颁布，确立共和国的制度框架。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -2029,9 +2032,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2051,7 +2055,7 @@ window.YearCalendarHolidayCache = {
         "title": "Green March",
         "caption": "Green March · Eid Al Massira Al Khadra",
         "description": "纪念1975年大规模民众进入西撒哈拉的行动，在国家叙事中象征领土主张与群众动员。",
-        "motif": "crescentLantern",
+        "motif": "lanterns",
         "gradient": [
           "#101729",
           "#27345f",
@@ -2061,11 +2065,12 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "islamic",
-          "religious",
           "light",
-          "sky",
-          "botanical"
+          "celebration",
+          "culture",
+          "botanical",
+          "islamic",
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2085,7 +2090,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -2095,10 +2100,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 58,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -2128,7 +2132,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Pupusa Festival",
         "caption": "National Pupusa Festival · Festival Nacional De La Pupusa",
         "description": "庆祝玉米饼包馅的国民美食普普萨，餐桌、市集和地方竞赛把家常味道变成节庆。",
-        "motif": "carnivalMasks",
+        "motif": "streamers",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -2138,11 +2142,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 73,
         "tags": [
+          "civic",
           "celebration",
-          "procession",
-          "folk",
-          "market",
-          "civic"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2162,7 +2164,7 @@ window.YearCalendarHolidayCache = {
         "title": "October Revolution Day",
         "caption": "October Revolution Day · Belarus",
         "description": "白俄罗斯十月革命日纪念1917年俄国革命，是少数仍把这一苏联历史节点列为公众假日的国家纪念日。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -2172,8 +2174,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -2229,7 +2232,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Pupusa Festival",
         "caption": "National Pupusa Festival · Festival Nacional De La Pupusa",
         "description": "庆祝玉米饼包馅的国民美食普普萨，餐桌、市集和地方竞赛把家常味道变成节庆。",
-        "motif": "carnivalMasks",
+        "motif": "streamers",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -2239,11 +2242,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 73,
         "tags": [
+          "civic",
           "celebration",
-          "procession",
-          "folk",
-          "market",
-          "civic"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2331,7 +2332,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Independence Day",
         "caption": "National Independence Day · ទិវាបុណ្យឯករាជ្យជាតិ",
         "description": "柬埔寨独立日纪念国家摆脱法国殖民统治，庆典和纪念仪式回顾主权确立及此后的国家建设。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -2342,8 +2343,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2363,7 +2363,7 @@ window.YearCalendarHolidayCache = {
         "title": "Deepavali",
         "caption": "Deepavali · Singapore",
         "description": "排灯节是印度文化圈重要节日，象征光明战胜黑暗，人们常点灯、团聚、互赠甜食并装饰家园。",
-        "motif": "sunRibbons",
+        "motif": "bookPress",
         "gradient": [
           "#151821",
           "#5b2530",
@@ -2373,8 +2373,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f3f3f5",
         "priority": 69,
         "tags": [
-          "sun",
-          "celebration"
+          "literature",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2530,7 +2531,7 @@ window.YearCalendarHolidayCache = {
         "title": "Veterans Day",
         "caption": "Veterans Day · United States",
         "description": "退伍军人节纪念服役军人的贡献，在美国常有公共仪式、旗帜和对军人的致敬。",
-        "motif": "paperCut",
+        "motif": "tricolor",
         "gradient": [
           "#101a34",
           "#4a2432",
@@ -2541,8 +2542,7 @@ window.YearCalendarHolidayCache = {
         "priority": 78,
         "tags": [
           "civic",
-          "celebration",
-          "culture"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2563,7 +2563,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Pupusa Festival",
         "caption": "National Pupusa Festival · Festival Nacional De La Pupusa",
         "description": "庆祝玉米饼包馅的国民美食普普萨，餐桌、市集和地方竞赛把家常味道变成节庆。",
-        "motif": "carnivalMasks",
+        "motif": "dragonDance",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -2574,9 +2574,9 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "celebration",
+          "culture",
           "procession",
           "folk",
-          "market",
           "civic"
         ],
         "source": {
@@ -2632,7 +2632,7 @@ window.YearCalendarHolidayCache = {
         "title": "Remembrance Day",
         "caption": "Remembrance Day · Canada",
         "description": "阵亡将士纪念日以红罂粟、默哀和纪念仪式追思战争中的军人与平民牺牲者。",
-        "motif": "doveGarland",
+        "motif": "candle",
         "gradient": [
           "#17161c",
           "#5d2630",
@@ -2642,10 +2642,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f3f3f5",
         "priority": 70,
         "tags": [
-          "remembrance",
+          "memorial",
           "light",
-          "civic",
-          "memorial"
+          "winter",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2665,7 +2665,7 @@ window.YearCalendarHolidayCache = {
         "title": "St Martin's Day",
         "caption": "St Martin's Day · Switzerland",
         "description": "瑞士部分地区在圣马丁节纪念图尔的圣马丁，秋季集市与聚餐等地方习俗延续分享和邻里相聚的传统。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#151b27",
           "#4d2727",
@@ -2675,8 +2675,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0f0f2",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -2701,7 +2701,7 @@ window.YearCalendarHolidayCache = {
         "title": "Armistice Day",
         "caption": "Armistice Day · Armistice",
         "description": "停战纪念日纪念第一次世界大战停战，人们常以默哀、红罂粟、献花和公共仪式追思战争中的牺牲者。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -2711,9 +2711,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 61,
         "tags": [
-          "religious",
-          "heritage",
-          "light"
+          "literature",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2765,7 +2765,7 @@ window.YearCalendarHolidayCache = {
         "title": "Armistice Day",
         "caption": "Armistice Day · France",
         "description": "停战纪念日纪念第一次世界大战停战，人们常以默哀、红罂粟、献花和公共仪式追思战争中的牺牲者。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#101d3f",
           "#342742",
@@ -2775,8 +2775,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 70,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -2835,7 +2835,7 @@ window.YearCalendarHolidayCache = {
         "title": "Maore Day",
         "caption": "Maore Day · Comoros",
         "description": "科摩罗马约特日聚焦马约特岛与群岛的历史联系及主权议题，是国家身份和区域关系的纪念节点。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -2845,8 +2845,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2902,7 +2903,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Pupusa Festival",
         "caption": "National Pupusa Festival · Festival Nacional De La Pupusa",
         "description": "庆祝玉米饼包馅的国民美食普普萨，餐桌、市集和地方竞赛把家常味道变成节庆。",
-        "motif": "carnivalMasks",
+        "motif": "marketBanners",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -2912,11 +2913,11 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 73,
         "tags": [
-          "celebration",
-          "procession",
-          "folk",
           "market",
-          "civic"
+          "celebration",
+          "folk",
+          "civic",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -2969,7 +2970,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Peace Day",
         "caption": "National Peace Day · Ivory Coast",
         "description": "强调社会和解与安宁，公共活动围绕对话、团结与不同社区的共同生活。",
-        "motif": "doveGarland",
+        "motif": "oliveBranches",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -2979,9 +2980,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 73,
         "tags": [
-          "remembrance",
-          "light",
-          "civic"
+          "heritage",
+          "botanical",
+          "civic",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3001,7 +3003,7 @@ window.YearCalendarHolidayCache = {
         "title": "Republic Proclamation Day",
         "caption": "Republic Proclamation Day · Proclamação da República",
         "description": "纪念1889年推翻帝制、建立共和国，是巴西政治体制的转折点。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#102622",
           "#465c2d",
@@ -3011,9 +3013,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 71,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3033,7 +3036,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint Leopold's Day",
         "caption": "Saint Leopold's Day · Leopolditag",
         "description": "纪念下奥地利与维也纳的守护圣人利奥波德，学校假日和地方活动带有区域传统色彩。",
-        "motif": "stainedGlass",
+        "motif": "starfield",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -3043,9 +3046,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 53,
         "tags": [
-          "religious",
-          "heritage",
-          "light"
+          "sky",
+          "light",
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3100,7 +3103,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence of Cartagena",
         "caption": "Independence of Cartagena · Independencia de Cartagena",
         "description": "卡塔赫纳独立日纪念1811年新格拉纳达港城宣布独立，哥伦比亚加勒比城市传统中常有游行和节庆。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -3111,8 +3114,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3166,7 +3168,7 @@ window.YearCalendarHolidayCache = {
         "title": "King's Birthday",
         "caption": "King's Birthday · Falkland Islands",
         "description": "英联邦传统中的国王生日假日用来象征君主制与国家礼仪，也常成为当地的长周末。",
-        "motif": "maritimeFlags",
+        "motif": "rainGarden",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -3176,10 +3178,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical",
+          "seasonal"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3199,7 +3200,7 @@ window.YearCalendarHolidayCache = {
         "title": "Statia Day",
         "caption": "Statia Day · Caribbean Netherlands",
         "description": "圣尤斯特歇斯岛日纪念岛屿的历史与身份，居民借此回顾地方传统、社区联系和对家园的归属感。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -3209,8 +3210,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 62,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3232,7 +3234,7 @@ window.YearCalendarHolidayCache = {
         "title": "Presidents' Day",
         "caption": "Presidents' Day · Marshall Islands",
         "description": "总统日纪念马绍尔群岛建国以来的总统，尤其回顾首任总统阿马塔·卡布阿及国家发展的历史。",
-        "motif": "maritimeFlags",
+        "motif": "oceanCompass",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -3244,8 +3246,7 @@ window.YearCalendarHolidayCache = {
         "tags": [
           "maritime",
           "water",
-          "civic",
-          "island"
+          "travel"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3265,7 +3266,7 @@ window.YearCalendarHolidayCache = {
         "title": "Struggle for Freedom and Democracy Day",
         "caption": "Struggle for Freedom and Democracy Day · Den boje za svobodu a demokracii a Mezinárodní den studentstva",
         "description": "捷克自由与民主斗争日纪念1939年学生抗议和1989年天鹅绒革命，强调公民自由和民主转型。",
-        "motif": "oliveBranches",
+        "motif": "springBuds",
         "gradient": [
           "#10251f",
           "#465c2d",
@@ -3275,9 +3276,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 61,
         "tags": [
-          "heritage",
           "botanical",
-          "civic"
+          "spring"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3332,7 +3332,7 @@ window.YearCalendarHolidayCache = {
         "title": "Struggle for Freedom and Democracy Day",
         "caption": "Struggle for Freedom and Democracy Day · Deň boja za slobodu a demokraciu",
         "description": "纪念1939年学生抗议与1989年剧变，是反威权记忆与公民社会传统的公共日。",
-        "motif": "oliveBranches",
+        "motif": "gardenGate",
         "gradient": [
           "#10251f",
           "#465c2d",
@@ -3342,9 +3342,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 56,
         "tags": [
-          "heritage",
           "botanical",
-          "civic"
+          "heritage",
+          "seasonal"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3699,7 +3699,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -3709,10 +3709,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 58,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -3737,7 +3736,7 @@ window.YearCalendarHolidayCache = {
         "title": "Prince's Day",
         "caption": "Prince's Day · Monaco",
         "description": "摩纳哥亲王日是国家庆典日，围绕亲王和国家礼仪展开，常见弥撒、阅兵、宫廷仪式和城市旗帜。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -3747,8 +3746,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -3771,7 +3771,7 @@ window.YearCalendarHolidayCache = {
         "title": "Discovery of Puerto Rico",
         "caption": "Discovery of Puerto Rico · Día del Descubrimiento de Puerto Rico",
         "description": "回望1493年哥伦布航行抵达岛屿的殖民历史，如今也引发对原住民与殖民记忆的反思。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -3781,8 +3781,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3804,7 +3805,7 @@ window.YearCalendarHolidayCache = {
         "title": "King's Birthday",
         "caption": "King's Birthday · Saint Helena, Ascension and Tristan da Cunha",
         "description": "英联邦传统中的国王生日假日用来象征君主制与国家礼仪，也常成为当地的长周末。",
-        "motif": "stainedGlass",
+        "motif": "lotusMandala",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -3815,8 +3816,9 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "religious",
-          "heritage",
-          "light"
+          "botanical",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3836,7 +3838,7 @@ window.YearCalendarHolidayCache = {
         "title": "Black Awareness Day",
         "caption": "Black Awareness Day · Dia da Consciência Negra",
         "description": "纪念黑人历史、文化与反种族歧视，也纪念反抗奴隶制的历史人物和社会运动。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#102622",
           "#465c2d",
@@ -3846,8 +3848,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 63,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3867,7 +3870,7 @@ window.YearCalendarHolidayCache = {
         "title": "Matari'i",
         "caption": "Matari'i · French Polynesia",
         "description": "马塔里伊节以昴星团在天空中的变化标记波利尼西亚传统季节，连接丰收、自然节律与岛屿文化。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -3877,8 +3880,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3934,7 +3938,7 @@ window.YearCalendarHolidayCache = {
         "title": "Day of the Queen of Peace",
         "caption": "Day of the Queen of Peace · Dia de la Reina de la Paz",
         "description": "纪念国家守护圣母和平之后，宗教游行和地方庆典体现天主教传统。",
-        "motif": "doveGarland",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -3944,9 +3948,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 61,
         "tags": [
-          "remembrance",
+          "memorial",
           "light",
-          "civic"
+          "winter",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3966,7 +3971,7 @@ window.YearCalendarHolidayCache = {
         "title": "South Capital's Day Cahul",
         "caption": "South Capital's Day Cahul · Moldova",
         "description": "庆祝南部城市卡胡尔的地方身份，与城市活动、文化节目和社区聚会相连。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -3976,8 +3981,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -3997,7 +4003,7 @@ window.YearCalendarHolidayCache = {
         "title": "Remembrance Day of the Tragedy of 21 November 2013",
         "caption": "Remembrance Day of the Tragedy of 21 November 2013 · 2013. gada 21. novembra traģēdijas atceres diena",
         "description": "这一纪念日缅怀二〇一三年里加祖利图德超市屋顶坍塌事故的遇难者，也提醒社会关注公共安全。",
-        "motif": "doveGarland",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -4007,10 +4013,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 59,
         "tags": [
-          "remembrance",
+          "memorial",
           "light",
-          "civic",
-          "memorial"
+          "winter",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4030,7 +4036,7 @@ window.YearCalendarHolidayCache = {
         "title": "Day of the establishment of the General Framework Agreement for Peace in BiH",
         "caption": "Day of the establishment of the General Framework Agreement for Peace in BiH · Dan uspostavljanja Opšteg okvirnog sporazuma za mir u BiH",
         "description": "这一天纪念结束波黑战争的《代顿和平协议》框架形成，公共记忆中连着停火、重建和战后政治秩序。",
-        "motif": "doveGarland",
+        "motif": "oliveBranches",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -4040,9 +4046,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 59,
         "tags": [
-          "remembrance",
-          "light",
-          "civic"
+          "heritage",
+          "botanical",
+          "civic",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4096,7 +4103,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Sovereignty Day",
         "caption": "National Sovereignty Day · Día de la Soberanía Nacional",
         "description": "纪念1845年奥夫利加多河湾战役，强调维护河流通行主权与国家独立尊严。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4107,8 +4114,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4128,7 +4135,7 @@ window.YearCalendarHolidayCache = {
         "title": "The 1949 Great March and Restoration Day",
         "caption": "The 1949 Great March and Restoration Day · British Virgin Islands",
         "description": "这一纪念日回顾英属维尔京群岛居民一九四九年的大游行，以及随后恢复立法议会的政治历程。",
-        "motif": "maritimeFlags",
+        "motif": "rainGarden",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -4138,10 +4145,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical",
+          "seasonal"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4161,7 +4167,7 @@ window.YearCalendarHolidayCache = {
         "title": "Water Festival",
         "caption": "Water Festival · ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ",
         "description": "送水节与柬埔寨的河流和季节变化相连，赛龙舟、灯船和滨水庆典把各地居民聚在一起。",
-        "motif": "carnivalMasks",
+        "motif": "streamers",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -4171,11 +4177,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
+          "civic",
           "celebration",
-          "procession",
-          "folk",
-          "market",
-          "water"
+          "water",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4296,7 +4301,7 @@ window.YearCalendarHolidayCache = {
         "title": "Presidents Day",
         "caption": "Presidents Day · Micronesia",
         "description": "密克罗尼西亚总统日向历任国家领导人及其公共服务致意，也让人们回顾联邦制度与国家建设的历程。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -4306,8 +4311,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4329,7 +4335,7 @@ window.YearCalendarHolidayCache = {
         "title": "Water Festival",
         "caption": "Water Festival · ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ",
         "description": "送水节与柬埔寨的河流和季节变化相连，赛龙舟、灯船和滨水庆典把各地居民聚在一起。",
-        "motif": "carnivalMasks",
+        "motif": "dragonDance",
         "gradient": [
           "#18142a",
           "#5a2f4c",
@@ -4340,9 +4346,9 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "celebration",
+          "culture",
           "procession",
           "folk",
-          "market",
           "water"
         ],
         "source": {
@@ -4404,7 +4410,7 @@ window.YearCalendarHolidayCache = {
         "title": "Thanksgiving Day",
         "caption": "Thanksgiving Day · Norfolk Island",
         "description": "感恩节以感谢、收获和团聚为核心，常见习俗包括家庭餐桌、秋日食物和与亲友共度假日。",
-        "motif": "folkEmbroidery",
+        "motif": "paperCut",
         "gradient": [
           "#211916",
           "#604026",
@@ -4414,10 +4420,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 73,
         "tags": [
-          "folk",
-          "heritage",
-          "culture",
-          "celebration"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4437,7 +4442,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Suriname",
         "description": "纪念1975年脱离荷兰统治、苏里南独立。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4448,8 +4453,7 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4603,7 +4607,7 @@ window.YearCalendarHolidayCache = {
         "title": "Thanksgiving Day",
         "caption": "Thanksgiving Day · United States Virgin Islands",
         "description": "感恩节以感谢、收获和团聚为核心，常见习俗包括家庭餐桌、秋日食物和与亲友共度假日。",
-        "motif": "maritimeFlags",
+        "motif": "rainGarden",
         "gradient": [
           "#211916",
           "#604026",
@@ -4613,10 +4617,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 73,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island",
+          "botanical",
+          "seasonal",
           "celebration"
         ],
         "source": {
@@ -4637,7 +4640,7 @@ window.YearCalendarHolidayCache = {
         "title": "Republic Day",
         "caption": "Republic Day · Улс тунхагласны өдөр",
         "description": "蒙古国共和国日纪念1924年人民共和国宣告成立和首部宪法通过，是现代蒙古国家制度史的重要节点。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4648,8 +4651,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4703,7 +4705,7 @@ window.YearCalendarHolidayCache = {
         "title": "Thanksgiving Day",
         "caption": "Thanksgiving Day · Día de Acción de Gracias",
         "description": "感恩节以感谢、收获和团聚为核心，常见习俗包括家庭餐桌、秋日食物和与亲友共度假日。",
-        "motif": "harvestSheaves",
+        "motif": "oliveBranches",
         "gradient": [
           "#211916",
           "#604026",
@@ -4713,9 +4715,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 69,
         "tags": [
+          "heritage",
           "botanical",
-          "harvest",
-          "seasonal",
+          "civic",
           "celebration"
         ],
         "source": {
@@ -4736,7 +4738,7 @@ window.YearCalendarHolidayCache = {
         "title": "Thanksgiving",
         "caption": "Thanksgiving · Micronesia",
         "description": "感恩节以感谢、收获和团聚为核心，常见习俗包括家庭餐桌、秋日食物和与亲友共度假日。",
-        "motif": "harvestSheaves",
+        "motif": "sunRibbons",
         "gradient": [
           "#211916",
           "#604026",
@@ -4746,9 +4748,7 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 67,
         "tags": [
-          "botanical",
-          "harvest",
-          "seasonal",
+          "sun",
           "celebration"
         ],
         "source": {
@@ -4802,7 +4802,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -4812,10 +4812,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 58,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -4874,7 +4873,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Mauritania",
         "description": "纪念1960年脱离法国统治、毛里塔尼亚独立。",
-        "motif": "cityParade",
+        "motif": "sportsMedals",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4884,9 +4883,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 73,
         "tags": [
-          "civic",
+          "sports",
           "celebration",
-          "procession"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4906,7 +4905,7 @@ window.YearCalendarHolidayCache = {
         "title": "Republic Day",
         "caption": "Republic Day · Jour de la République",
         "description": "刚果共和国日纪念1958年法兰西共同体内自治共和国成立，后来成为独立国家道路上的政治节点。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4917,8 +4916,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4938,7 +4936,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Independencia de Panamá de España",
         "description": "纪念1821年脱离西班牙统治、加入大哥伦比亚。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4949,8 +4947,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -4972,7 +4969,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Unity Day",
         "caption": "National Unity Day · Vanuatu",
         "description": "国家团结日强调瓦努阿图各岛屿、语言与社区之间的联系，公共活动表达对共同国家身份的认同。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -4983,8 +4980,7 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5004,7 +5000,7 @@ window.YearCalendarHolidayCache = {
         "title": "William V. S. Tubman's Birthday",
         "caption": "William V. S. Tubman's Birthday · Liberia",
         "description": "回顾利比里亚前总统塔布曼的政治生涯与他所处的国家历史时期。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -5014,8 +5010,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5102,7 +5098,7 @@ window.YearCalendarHolidayCache = {
         "title": "Flag and Independence Day",
         "caption": "Flag and Independence Day · Albania",
         "description": "阿尔巴尼亚国旗与独立日纪念1912年在发罗拉宣布独立，红底双头鹰旗帜是这一天最醒目的象征。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5113,8 +5109,8 @@ window.YearCalendarHolidayCache = {
         "priority": 72,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -5137,7 +5133,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint Andrew's Day",
         "caption": "Saint Andrew's Day · United Kingdom",
         "description": "苏格兰的国庆日，纪念守护圣人圣安德鲁，以旗帜、音乐和庆典表达苏格兰身份。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#111b32",
           "#482538",
@@ -5147,9 +5143,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e65b5b",
         "priority": 67,
         "tags": [
-          "religious",
+          "literature",
+          "culture",
           "heritage",
-          "light"
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5169,7 +5166,7 @@ window.YearCalendarHolidayCache = {
         "title": "Chatham Islands Anniversary Day",
         "caption": "Chatham Islands Anniversary Day · New Zealand",
         "description": "查塔姆群岛周年纪念日是新西兰地方假日，标记群岛独特的地方历史、社区身份和海岛生活。",
-        "motif": "maritimeFlags",
+        "motif": "tropicalBloom",
         "gradient": [
           "#101d34",
           "#293f5d",
@@ -5179,10 +5176,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 64,
         "tags": [
-          "maritime",
+          "island",
+          "botanical",
           "water",
-          "civic",
-          "island"
+          "maritime"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5237,7 +5234,7 @@ window.YearCalendarHolidayCache = {
         "title": "St Andrew's Day",
         "caption": "St Andrew's Day · Portugal",
         "description": "圣安德鲁日纪念苏格兰守护圣人，在苏格兰和相关社区中常有旗帜、音乐和文化庆祝。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -5247,8 +5244,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 58,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -5273,7 +5271,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Dita e Pavarësisë",
         "description": "纪念1912年宣布独立，结束奥斯曼帝国数百年的统治。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5283,9 +5281,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5307,7 +5306,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day",
         "caption": "National Day · Central African Republic",
         "description": "纪念1958年共和国宣告成立，是国家纪念日。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5318,8 +5317,7 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5339,7 +5337,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Portugal",
         "description": "纪念1640年恢复独立，结束与西班牙共主的王朝时期。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5350,8 +5348,7 @@ window.YearCalendarHolidayCache = {
         "priority": 72,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -5374,7 +5371,7 @@ window.YearCalendarHolidayCache = {
         "title": "Restoration of Independence",
         "caption": "Restoration of Independence · Restauração da Independência",
         "description": "葡萄牙恢复独立日纪念1640年摆脱西班牙哈布斯堡王朝统治，布拉干萨王朝和国家主权记忆由此展开。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5385,8 +5382,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5406,7 +5402,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day/Great Union",
         "caption": "National Day/Great Union · Ziua Națională/Marea Unire",
         "description": "罗马尼亚国庆日纪念1918年特兰西瓦尼亚等地与罗马尼亚王国统一，常以阅兵、旗帜和城市仪式庆祝。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -5417,8 +5413,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5640,7 +5635,7 @@ window.YearCalendarHolidayCache = {
         "title": "Gospel Day",
         "caption": "Gospel Day · Marshall Islands",
         "description": "马绍尔群岛福音日回顾基督教传入群岛的历史，教会礼拜、唱诗与社区活动延续当地宗教生活。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -5650,10 +5645,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5704,7 +5697,7 @@ window.YearCalendarHolidayCache = {
         "title": "Anniversary of the Coronation of H.M. King George Tubou I",
         "caption": "Anniversary of the Coronation of H.M. King George Tubou I · Tonga",
         "description": "汤加以这一节日纪念乔治·图普一世国王及王国形成的历史，王室记忆也与现代汤加的国家身份相连。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -5714,10 +5707,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 61,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5803,7 +5794,7 @@ window.YearCalendarHolidayCache = {
         "title": "Police Day",
         "caption": "Police Day · Policijas darbinieku diena",
         "description": "拉脱维亚警察日回顾警务机构的发展，向维护公共秩序与社区安全的警务人员致意。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -5813,8 +5804,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 56,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5871,7 +5863,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Självständighetsdagen",
         "description": "纪念1917年宣布独立，以烛光、升旗和纪念仪式度过。",
-        "motif": "maritimeFlags",
+        "motif": "oceanCompass",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -5883,8 +5875,8 @@ window.YearCalendarHolidayCache = {
         "tags": [
           "maritime",
           "water",
-          "civic",
-          "island"
+          "travel",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -5972,7 +5964,7 @@ window.YearCalendarHolidayCache = {
         "title": "Commemoration Day of Victims of Genocide Against the Latvian People By the Totalitarian Communist Regime",
         "caption": "Commemoration Day of Victims of Genocide Against the Latvian People By the Totalitarian Communist Regime · Pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upuru piemiņas diena",
         "description": "这一天缅怀苏联极权统治下遭迫害的拉脱维亚人民，让受害者经历与人权、历史记忆保持可见。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -5982,8 +5974,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 56,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6005,7 +5998,7 @@ window.YearCalendarHolidayCache = {
         "title": "Monday following Constitution Day",
         "caption": "Monday following Constitution Day · Spain",
         "description": "西班牙部分地区的宪法日后星期一是围绕12月宪法日形成的地方休假安排，让公共纪念延伸为长周末。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#211619",
           "#63362a",
@@ -6015,9 +6008,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e65b5b",
         "priority": 74,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -6047,7 +6041,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Ambrose",
         "caption": "St. Ambrose · Italy",
         "description": "纪念米兰的守护圣人安波罗修，米兰以宗教礼仪、市集和冬季城市活动迎接节日季。",
-        "motif": "petals",
+        "motif": "gardenGate",
         "gradient": [
           "#10251f",
           "#4f2c31",
@@ -6058,7 +6052,8 @@ window.YearCalendarHolidayCache = {
         "priority": 62,
         "tags": [
           "botanical",
-          "memorial"
+          "heritage",
+          "seasonal"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -6085,7 +6080,7 @@ window.YearCalendarHolidayCache = {
         "title": "Constitution Day",
         "caption": "Constitution Day · Northern Mariana Islands",
         "description": "北马里亚纳群岛的宪法日，纪念自治宪政体制生效。",
-        "motif": "maritimeFlags",
+        "motif": "tropicalBloom",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -6095,10 +6090,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 73,
         "tags": [
-          "maritime",
+          "island",
+          "botanical",
           "water",
-          "civic",
-          "island"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6118,7 +6113,7 @@ window.YearCalendarHolidayCache = {
         "title": "Immaculate Conception",
         "caption": "Immaculate Conception · Immacolata Concezione",
         "description": "圣母无染原罪节源自天主教传统，纪念圣母玛利亚的纯洁信仰，在许多国家是宗教假日。",
-        "motif": "stainedGlass",
+        "motif": "lotusMandala",
         "gradient": [
           "#10251f",
           "#4f2c31",
@@ -6129,8 +6124,9 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "religious",
-          "heritage",
-          "light"
+          "botanical",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6150,7 +6146,7 @@ window.YearCalendarHolidayCache = {
         "title": "Immaculate Conception",
         "caption": "Immaculate Conception · Inmaculada Concepción",
         "description": "圣母无染原罪节源自天主教传统，纪念圣母玛利亚的纯洁信仰，在许多国家是宗教假日。",
-        "motif": "stainedGlass",
+        "motif": "lotusMandala",
         "gradient": [
           "#211619",
           "#63362a",
@@ -6161,8 +6157,9 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "religious",
-          "heritage",
-          "light"
+          "botanical",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6182,7 +6179,7 @@ window.YearCalendarHolidayCache = {
         "title": "Battle Day",
         "caption": "Battle Day · Falkland Islands",
         "description": "海战纪念日回顾一九一四年福克兰群岛附近的海战，岛上以纪念活动追思战争历史及其中的人们。",
-        "motif": "maritimeFlags",
+        "motif": "oceanCompass",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -6194,8 +6191,7 @@ window.YearCalendarHolidayCache = {
         "tags": [
           "maritime",
           "water",
-          "civic",
-          "island"
+          "travel"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6247,7 +6243,7 @@ window.YearCalendarHolidayCache = {
         "title": "Mother's Day",
         "caption": "Mother's Day · Día de las Madres",
         "description": "巴拿马母亲节定在12月8日，与圣母无染原罪日相连，家庭聚会、鲜花和向母亲致意是常见主题。",
-        "motif": "petals",
+        "motif": "oliveBranches",
         "gradient": [
           "#241525",
           "#643044",
@@ -6257,8 +6253,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d7b56b",
         "priority": 61,
         "tags": [
+          "heritage",
           "botanical",
-          "memorial"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6313,7 +6310,7 @@ window.YearCalendarHolidayCache = {
         "title": "Immaculate Conception's Day",
         "caption": "Immaculate Conception's Day · Monaco",
         "description": "摩纳哥圣母无染原罪日源自天主教礼仪，纪念圣母玛利亚无原罪始胎，也进入冬季宗教节庆序列。",
-        "motif": "stainedGlass",
+        "motif": "candle",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -6323,9 +6320,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 64,
         "tags": [
-          "religious",
-          "heritage",
-          "light"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -6414,7 +6411,7 @@ window.YearCalendarHolidayCache = {
         "title": "Battle of Ayacucho",
         "caption": "Battle of Ayacucho · Batalla de Ayacucho",
         "description": "阿亚库乔战役纪念日回顾南美独立战争的重要战役，秘鲁借此缅怀独立进程与共和国的形成。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -6424,8 +6421,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6481,7 +6479,7 @@ window.YearCalendarHolidayCache = {
         "title": "Victory Day",
         "caption": "Victory Day · Iraq",
         "description": "伊拉克胜利日纪念国家宣布战胜极端组织“伊斯兰国”的历史节点，也缅怀在冲突中失去生命的人们。",
-        "motif": "laurelTorch",
+        "motif": "oliveBranches",
         "gradient": [
           "#151515",
           "#55302d",
@@ -6491,9 +6489,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 65,
         "tags": [
-          "civic",
-          "remembrance",
-          "light"
+          "heritage",
+          "botanical",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6513,7 +6511,7 @@ window.YearCalendarHolidayCache = {
         "title": "Human Rights and Peace Day",
         "caption": "Human Rights and Peace Day · Kiribati",
         "description": "基里巴斯人权与和平日围绕尊重人的权利与和平共处展开，提醒社区关注公平、尊严和彼此照顾。",
-        "motif": "doveGarland",
+        "motif": "laurelTorch",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -6523,9 +6521,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 65,
         "tags": [
+          "civic",
           "remembrance",
-          "light",
-          "civic"
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6545,7 +6543,7 @@ window.YearCalendarHolidayCache = {
         "title": "Human Rights Day",
         "caption": "Human Rights Day · Namibia",
         "description": "人权日纪念人的尊严、自由与平等，在不同国家可能对应本国民主运动或联合国人权传统。",
-        "motif": "doveGarland",
+        "motif": "oliveBranches",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -6555,8 +6553,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 65,
         "tags": [
-          "remembrance",
-          "light",
+          "heritage",
+          "botanical",
           "civic"
         ],
         "source": {
@@ -6612,7 +6610,7 @@ window.YearCalendarHolidayCache = {
         "title": "Proclamation of Independence Day",
         "caption": "Proclamation of Independence Day · Burkina Faso",
         "description": "回顾1958年上沃尔特共和国宣告成立，是此后建国历程的重要节点。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6623,8 +6621,7 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6644,7 +6641,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "stainedGlass",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -6655,9 +6652,8 @@ window.YearCalendarHolidayCache = {
         "priority": 58,
         "tags": [
           "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "heritage",
+          "light"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -6684,7 +6680,7 @@ window.YearCalendarHolidayCache = {
         "title": "Jamhuri Day",
         "caption": "Jamhuri Day · Kenya",
         "description": "纪念1963年独立与1964年成为共和国，是国家庆典、授勋和公共仪式的重要日子。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -6694,8 +6690,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6717,7 +6714,7 @@ window.YearCalendarHolidayCache = {
         "title": "National day",
         "caption": "National day · Saint Lucia",
         "description": "圣卢西亚的国家日，与守护圣人圣露西亚的纪念同日。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -6727,9 +6724,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 73,
         "tags": [
-          "religious",
+          "literature",
+          "culture",
           "heritage",
-          "light",
           "civic"
         ],
         "source": {
@@ -6750,7 +6747,7 @@ window.YearCalendarHolidayCache = {
         "title": "​​​Republic Day",
         "caption": "​​​Republic Day · Malta",
         "description": "马耳他共和国日纪念1974年成为共和国，国家礼仪和纪念活动常围绕总统制度与现代国家身份展开。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6761,8 +6758,8 @@ window.YearCalendarHolidayCache = {
         "priority": 72,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -6785,7 +6782,7 @@ window.YearCalendarHolidayCache = {
         "title": "Republic Day",
         "caption": "Republic Day · Jum ir-Repubblika",
         "description": "马耳他共和国日纪念1974年成为共和国，国家礼仪和纪念活动常围绕总统制度与现代国家身份展开。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6796,8 +6793,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6819,7 +6815,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day",
         "caption": "National Day · اليوم الوطني",
         "description": "巴林国庆日，以官方庆典、旗帜和公共活动表达国家身份。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6829,9 +6825,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6851,7 +6848,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Тәуелсіздік күні",
         "description": "纪念1991年宣布独立，是哈萨克斯坦的建国节点。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6861,9 +6858,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6883,7 +6881,7 @@ window.YearCalendarHolidayCache = {
         "title": "Day of Reconciliation",
         "caption": "Day of Reconciliation · South Africa",
         "description": "和解日是南非纪念族群和解与民主转型的公共假日，强调历史反思、共同生活和社会团结。",
-        "motif": "doveGarland",
+        "motif": "oliveBranches",
         "gradient": [
           "#10251f",
           "#1f415a",
@@ -6893,9 +6891,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 63,
         "tags": [
-          "remembrance",
-          "light",
-          "civic"
+          "heritage",
+          "botanical",
+          "civic",
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6915,7 +6914,7 @@ window.YearCalendarHolidayCache = {
         "title": "Victory Day",
         "caption": "Victory Day · বিজয় দিবস",
         "description": "孟加拉国胜利日纪念1971年独立战争胜利，国旗、纪念碑献花和公共活动表达对解放历史的追忆。",
-        "motif": "laurelTorch",
+        "motif": "doveGarland",
         "gradient": [
           "#151515",
           "#55302d",
@@ -6925,9 +6924,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 61,
         "tags": [
-          "civic",
           "remembrance",
-          "light"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6949,7 +6948,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day",
         "caption": "National Day · اليوم الوطني",
         "description": "巴林国庆日，以官方庆典、旗帜和公共活动表达国家身份。",
-        "motif": "cityParade",
+        "motif": "sportsMedals",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -6959,9 +6958,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sports",
           "celebration",
-          "procession"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -6981,7 +6980,7 @@ window.YearCalendarHolidayCache = {
         "title": "Revolution Day",
         "caption": "Revolution Day · عيد الثورة",
         "description": "纪念2010年引发政治变革的社会运动，是革命纪念日。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -6991,8 +6990,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7047,7 +7047,7 @@ window.YearCalendarHolidayCache = {
         "title": "Nigerien Republic Day",
         "caption": "Nigerien Republic Day · Niger",
         "description": "尼日尔共和国日纪念1958年成为法兰西共同体内自治共和国，是走向独立国家的重要制度节点。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7057,9 +7057,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 73,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7081,7 +7082,7 @@ window.YearCalendarHolidayCache = {
         "title": "Abolition of slavery",
         "caption": "Abolition of slavery · France",
         "description": "法国部分海外地区回望奴隶制终结，也让人思考殖民历史、自由与公民平等的意义。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#101d3f",
           "#342742",
@@ -7091,8 +7092,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -7151,7 +7153,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day of Mourning",
         "caption": "National Day of Mourning · Día de Duelo Nacional",
         "description": "巴拿马的国家纪念日，纪念国家成立、宪法传统或重要历史节点。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7162,8 +7164,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7216,7 +7218,7 @@ window.YearCalendarHolidayCache = {
         "title": "Unity Day",
         "caption": "Unity Day · Zimbabwe",
         "description": "纪念1987年两大解放运动达成统一协议，象征结束内部冲突并推动民族和解。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7227,8 +7229,7 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7250,7 +7251,7 @@ window.YearCalendarHolidayCache = {
         "title": "Constitution Day",
         "caption": "Constitution Day · Micronesia",
         "description": "密克罗尼西亚的宪法日，纪念联邦宪政体制的确立。",
-        "motif": "cityParade",
+        "motif": "fireworks",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7260,9 +7261,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 70,
         "tags": [
-          "civic",
+          "sky",
           "celebration",
-          "procession"
+          "light",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7282,7 +7284,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Eve",
         "caption": "Christmas Eve · Julafton",
         "description": "平安夜是圣诞节前夜，许多国家会以家庭晚餐、教堂礼拜、礼物准备和冬夜灯饰迎接圣诞。",
-        "motif": "maritimeFlags",
+        "motif": "cityParade",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7292,11 +7294,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "maritime",
-          "water",
           "civic",
-          "island",
           "celebration",
+          "procession",
           "sky",
           "light"
         ],
@@ -7318,7 +7318,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Eve",
         "caption": "Christmas Eve · Бъдни вечер",
         "description": "平安夜是圣诞节前夜，许多国家会以家庭晚餐、教堂礼拜、礼物准备和冬夜灯饰迎接圣诞。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7328,8 +7328,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
+          "procession",
+          "sky",
           "light"
         ],
         "source": {
@@ -7350,7 +7352,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · عيد الاستقلال",
         "description": "纪念1951年利比亚独立，是联合国托管结束的节点。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7361,8 +7363,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7414,7 +7416,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Eve",
         "caption": "Christmas Eve · Παραμονή Χριστουγέννων",
         "description": "平安夜是圣诞节前夜，许多国家会以家庭晚餐、教堂礼拜、礼物准备和冬夜灯饰迎接圣诞。",
-        "motif": "fireworks",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7424,9 +7426,11 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
+          "memorial",
+          "light",
+          "winter",
           "celebration",
-          "light"
+          "sky"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7545,7 +7549,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Singapore",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7555,9 +7559,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 81,
         "tags": [
-          "sky",
-          "celebration",
-          "light"
+          "memorial",
+          "light",
+          "winter",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7577,7 +7582,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · France",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "musicWaves",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7587,9 +7592,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 78,
         "tags": [
-          "sky",
-          "celebration",
-          "light"
+          "music",
+          "culture",
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -7612,7 +7617,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Saint Helena, Ascension and Tristan da Cunha",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "stainedGlass",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7622,9 +7627,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 73,
         "tags": [
-          "religious",
-          "heritage",
+          "memorial",
           "light",
+          "winter",
           "celebration"
         ],
         "source": {
@@ -7645,7 +7650,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · United Kingdom",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7655,9 +7660,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 78,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7677,7 +7682,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Australia",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7688,8 +7693,8 @@ window.YearCalendarHolidayCache = {
         "priority": 78,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7741,7 +7746,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Germany",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "aurora",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7752,8 +7757,9 @@ window.YearCalendarHolidayCache = {
         "priority": 77,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "mountain",
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -7817,7 +7823,7 @@ window.YearCalendarHolidayCache = {
         "title": "2nd Day of Christmas",
         "caption": "2nd Day of Christmas · Germany",
         "description": "圣诞第二日延续圣诞节期的家庭探访、教堂礼仪和冬季休息，在欧洲多地也是公众假日。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7828,8 +7834,8 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -7852,7 +7858,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence and Unity Day",
         "caption": "Independence and Unity Day · Slovenia",
         "description": "斯洛文尼亚独立与统一日纪念1990年独立公投结果公布，强调国家独立选择和社会共识。",
-        "motif": "cityParade",
+        "motif": "laurelTorch",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -7863,8 +7869,8 @@ window.YearCalendarHolidayCache = {
         "priority": 72,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "remembrance",
+          "light"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -7887,7 +7893,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Stephen's Day",
         "caption": "St. Stephen's Day · Second Day of Christmas",
         "description": "圣斯德望日是圣诞节后的基督教纪念日，在欧洲多地也延续为家庭探访、休息和地方习俗的假日。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -7897,9 +7903,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -7919,7 +7925,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Day of Thanksgiving",
         "caption": "National Day of Thanksgiving · Solomon Islands",
         "description": "所罗门群岛的感恩节，以礼拜、家庭聚会和社区活动表达感谢。",
-        "motif": "maritimeFlags",
+        "motif": "rainGarden",
         "gradient": [
           "#211916",
           "#604026",
@@ -7929,10 +7935,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#9bb06d",
         "priority": 69,
         "tags": [
-          "maritime",
           "water",
+          "botanical",
+          "seasonal",
           "civic",
-          "island",
           "celebration"
         ],
         "source": {
@@ -8055,7 +8061,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Holiday",
         "caption": "Christmas Holiday · Falkland Islands",
         "description": "圣诞假期中的延续假日，人们继续休息、探亲并参加社区聚会。",
-        "motif": "lotusMandala",
+        "motif": "stainedGlass",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -8066,9 +8072,8 @@ window.YearCalendarHolidayCache = {
         "priority": 73,
         "tags": [
           "religious",
-          "botanical",
-          "culture",
           "heritage",
+          "light",
           "celebration"
         ],
         "source": {
@@ -8089,7 +8094,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint John the Evangelist",
         "caption": "Saint John the Evangelist · Vatican City",
         "description": "圣若望宗徒日纪念福音书传统中的约翰，在圣诞八日庆期内连接宗徒记忆和教会礼仪。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -8099,9 +8104,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 61,
         "tags": [
-          "religious",
+          "literature",
+          "culture",
           "heritage",
-          "light"
+          "religious"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -8158,7 +8164,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Stephen's Day",
         "caption": "St. Stephen's Day · Boxing Day",
         "description": "延续英联邦传统，在圣诞节次日继续休假、探亲、购物或观看体育赛事。",
-        "motif": "fireworks",
+        "motif": "candle",
         "gradient": [
           "#101d34",
           "#263a54",
@@ -8168,9 +8174,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8b95b",
         "priority": 70,
         "tags": [
-          "sky",
-          "celebration",
-          "light"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8190,7 +8196,7 @@ window.YearCalendarHolidayCache = {
         "title": "Boxing Day",
         "caption": "Boxing Day · New Zealand",
         "description": "延续英联邦传统，在圣诞节次日继续休假、探亲、购物或观看体育赛事。",
-        "motif": "fireworks",
+        "motif": "aurora",
         "gradient": [
           "#101d34",
           "#293f5d",
@@ -8201,7 +8207,7 @@ window.YearCalendarHolidayCache = {
         "priority": 67,
         "tags": [
           "sky",
-          "celebration",
+          "mountain",
           "light"
         ],
         "source": {
@@ -8222,7 +8228,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Observed)",
         "caption": "Christmas Day (Observed) · Bulgaria",
         "description": "圣诞节假期中的补假日，让公众休假不因与周末重叠而减少。",
-        "motif": "fireworks",
+        "motif": "musicWaves",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -8232,9 +8238,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 63,
         "tags": [
-          "sky",
-          "celebration",
-          "light"
+          "music",
+          "culture",
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -8257,7 +8263,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Stephen's Day",
         "caption": "St. Stephen's Day · Boxing Day",
         "description": "延续英联邦传统，在圣诞节次日继续休假、探亲、购物或观看体育赛事。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -8268,7 +8274,6 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "sky",
-          "celebration",
           "light"
         ],
         "source": {
@@ -8321,7 +8326,7 @@ window.YearCalendarHolidayCache = {
         "title": "St. Stephen's Day",
         "caption": "St. Stephen's Day · Boxing Day",
         "description": "延续英联邦传统，在圣诞节次日继续休假、探亲、购物或观看体育赛事。",
-        "motif": "maritimeFlags",
+        "motif": "cityParade",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -8331,10 +8336,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
-          "water",
           "civic",
-          "island"
+          "celebration",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8354,7 +8358,7 @@ window.YearCalendarHolidayCache = {
         "title": "Boxing Day",
         "caption": "Boxing Day · St. Stephen's Day",
         "description": "延续英联邦传统，在圣诞节次日继续休假、探亲、购物或观看体育赛事。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -8365,7 +8369,6 @@ window.YearCalendarHolidayCache = {
         "priority": 65,
         "tags": [
           "sky",
-          "celebration",
           "light"
         ],
         "source": {
@@ -8388,7 +8391,7 @@ window.YearCalendarHolidayCache = {
         "title": "Independence Day",
         "caption": "Independence Day · Тусгаар Тогтнолын Өдөр",
         "description": "纪念1911年宣布脱离清朝统治、蒙古独立。",
-        "motif": "cityParade",
+        "motif": "sportsMedals",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -8398,9 +8401,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "civic",
+          "sports",
           "celebration",
-          "procession"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8420,7 +8423,7 @@ window.YearCalendarHolidayCache = {
         "title": "Cambodia Peace Day",
         "caption": "Cambodia Peace Day · ទិវាសន្តិភាពនៅកម្ពុជា",
         "description": "回顾结束冲突、重建国家与社会的历程，是柬埔寨的和平纪念日。",
-        "motif": "doveGarland",
+        "motif": "stainedGlass",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -8430,9 +8433,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 61,
         "tags": [
-          "remembrance",
+          "religious",
+          "heritage",
           "light",
-          "civic"
+          "remembrance"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8454,7 +8458,7 @@ window.YearCalendarHolidayCache = {
         "title": "Government Holiday",
         "caption": "Government Holiday · Falkland Islands",
         "description": "政府机关假日，公共部门停止办公，居民进入年末的休息安排。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -8464,10 +8468,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 59,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8520,7 +8523,7 @@ window.YearCalendarHolidayCache = {
         "title": "Restoration of the Republic",
         "caption": "Restoration of the Republic · Switzerland",
         "description": "瑞士部分地方的共和国恢复日纪念地方政治制度恢复或自治传统，常以州和城市历史记忆为核心。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#151b27",
           "#4d2727",
@@ -8531,8 +8534,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -8589,7 +8591,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Eve",
         "caption": "New Year's Eve · Oudejaarsavond",
         "description": "公历除夕是迎接新年的前夜，许多地方会以家庭聚会、倒数、烟火或宗教礼仪告别旧年。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -8600,8 +8602,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8686,7 +8688,7 @@ window.YearCalendarHolidayCache = {
         "title": "Restoration Day",
         "caption": "Restoration Day · Restauration de la République",
         "description": "日内瓦纪念1813年恢复共和国，结束法国吞并、重回瑞士联邦。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#151b27",
           "#4d2727",
@@ -8696,8 +8698,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0f0f2",
         "priority": 62,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8717,7 +8720,7 @@ window.YearCalendarHolidayCache = {
         "title": "Government Holiday",
         "caption": "Government Holiday · Falkland Islands",
         "description": "政府机关假日，公共部门停止办公，居民进入年末的休息安排。",
-        "motif": "lotusMandala",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -8727,10 +8730,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 59,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8750,7 +8752,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Eve",
         "caption": "New Year's Eve · Fin de año",
         "description": "公历除夕是迎接新年的前夜，许多地方会以家庭聚会、倒数、烟火或宗教礼仪告别旧年。",
-        "motif": "fireworks",
+        "motif": "musicWaves",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -8760,8 +8762,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78b8e6",
         "priority": 69,
         "tags": [
-          "sky",
+          "music",
+          "culture",
           "celebration",
+          "sky",
           "light"
         ],
         "source": {
@@ -8784,7 +8788,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · 元旦",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -8795,8 +8799,8 @@ window.YearCalendarHolidayCache = {
         "priority": 88,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8849,7 +8853,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · Singapore",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "fireworks",
+        "motif": "aurora",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -8860,8 +8864,9 @@ window.YearCalendarHolidayCache = {
         "priority": 81,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "mountain",
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -8881,7 +8886,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · Saint Helena, Ascension and Tristan da Cunha",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "stainedGlass",
+        "motif": "templeBells",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -8978,7 +8983,7 @@ window.YearCalendarHolidayCache = {
         "title": "Triumph of the Revolution",
         "caption": "Triumph of the Revolution · Triunfo de la Revolución",
         "description": "纪念1959年革命胜利，古巴以公共仪式和庆典开启新年。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -8988,8 +8993,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9009,7 +9015,7 @@ window.YearCalendarHolidayCache = {
         "title": "Solemnity of Mary, Mother of God",
         "caption": "Solemnity of Mary, Mother of God · Maria Santissima Madre di Dio",
         "description": "天主教节日，纪念玛利亚作为天主之母，信众以弥撒迎接新年。",
-        "motif": "petals",
+        "motif": "waterFlowers",
         "gradient": [
           "#241525",
           "#643044",
@@ -9019,8 +9025,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d7b56b",
         "priority": 61,
         "tags": [
-          "botanical",
-          "memorial"
+          "water",
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9076,7 +9082,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · Rwanda",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -9086,9 +9092,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78b8e6",
         "priority": 73,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9108,7 +9114,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · Samoa",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "maritimeFlags",
+        "motif": "cityParade",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -9118,11 +9124,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78b8e6",
         "priority": 73,
         "tags": [
-          "maritime",
-          "water",
           "civic",
-          "island",
-          "celebration"
+          "celebration",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9185,7 +9189,7 @@ window.YearCalendarHolidayCache = {
         "title": "2 January",
         "caption": "2 January · United Kingdom",
         "description": "延续新年的休息节奏，在部分英联邦地区是跨年后的公共假日，便于继续团聚或旅行。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#111b32",
           "#482538",
@@ -9195,8 +9199,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e65b5b",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9216,7 +9221,7 @@ window.YearCalendarHolidayCache = {
         "title": "Takai Commission Holiday",
         "caption": "Takai Commission Holiday · Niue",
         "description": "纽埃的公共假日，与岛屿自治进程中的历史安排有关。",
-        "motif": "lotusMandala",
+        "motif": "petals",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -9226,10 +9231,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 65,
         "tags": [
-          "religious",
           "botanical",
-          "culture",
-          "heritage"
+          "memorial"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9249,7 +9252,7 @@ window.YearCalendarHolidayCache = {
         "title": "Carnival Day",
         "caption": "Carnival Day · Saint Kitts and Nevis",
         "description": "圣基茨和尼维斯的狂欢节，音乐、游行与化装表演延续加勒比节庆季。",
-        "motif": "stainedGlass",
+        "motif": "templeBells",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -9282,7 +9285,7 @@ window.YearCalendarHolidayCache = {
         "title": "Victory of Fidel Castro",
         "caption": "Victory of Fidel Castro · Día de Victoria de las Fuerzas Armadas",
         "description": "纪念1959年革命武装部队的胜利，是古巴革命纪念周期的一部分。",
-        "motif": "laurelTorch",
+        "motif": "sportsMedals",
         "gradient": [
           "#151515",
           "#55302d",
@@ -9292,9 +9295,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 61,
         "tags": [
-          "civic",
-          "remembrance",
-          "light"
+          "sports",
+          "celebration",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9316,7 +9319,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year holiday",
         "caption": "New Year holiday · Новогодние каникулы",
         "description": "新年假期延续公历新年的休息与庆祝，常用于家庭团聚、旅行和从岁末节奏过渡到新一年。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -9326,10 +9329,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 69,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage",
+          "memorial",
+          "light",
+          "winter",
           "celebration"
         ],
         "source": {
@@ -9448,7 +9450,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day Holiday",
         "caption": "New Year's Day Holiday · Albania",
         "description": "在元旦附近安排的补假，用来延续新年休假，或补足与周末重叠的公众假期。",
-        "motif": "lotusMandala",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -9458,10 +9460,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78b8e6",
         "priority": 72,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
+          "folk",
           "heritage",
+          "culture",
           "celebration"
         ],
         "source": {
@@ -9485,7 +9486,7 @@ window.YearCalendarHolidayCache = {
         "title": "Martyrs Day",
         "caption": "Martyrs Day · DR Congo",
         "description": "刚果民主共和国烈士日追忆争取国家自由和公共理想中牺牲的人，带有反殖民和国家记忆意味。",
-        "motif": "doveGarland",
+        "motif": "laurelTorch",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -9495,9 +9496,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 65,
         "tags": [
+          "civic",
           "remembrance",
-          "light",
-          "civic"
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9517,7 +9518,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year's Day",
         "caption": "New Year's Day · Viti i Ri",
         "description": "公历新年的第一天，用烟火、倒数、团聚和休息开启新一年的日历。",
-        "motif": "fireworks",
+        "motif": "starfield",
         "gradient": [
           "#151a2d",
           "#493456",
@@ -9528,8 +9529,8 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "sky",
-          "celebration",
-          "light"
+          "light",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9549,7 +9550,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year holiday",
         "caption": "New Year holiday · Новогодние каникулы",
         "description": "新年假期延续公历新年的休息与庆祝，常用于家庭团聚、旅行和从岁末节奏过渡到新一年。",
-        "motif": "lotusMandala",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -9559,10 +9560,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 69,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
+          "folk",
           "heritage",
+          "culture",
           "celebration"
         ],
         "source": {
@@ -9585,7 +9585,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Սուրբ Ծնունդ",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "musicWaves",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -9595,9 +9595,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
-          "celebration",
-          "light"
+          "music",
+          "culture",
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9617,7 +9617,7 @@ window.YearCalendarHolidayCache = {
         "title": "New Year holiday",
         "caption": "New Year holiday · Новогодние каникулы",
         "description": "新年假期延续公历新年的休息与庆祝，常用于家庭团聚、旅行和从岁末节奏过渡到新一年。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -9627,10 +9627,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 69,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage",
+          "memorial",
+          "light",
+          "winter",
           "celebration"
         ],
         "source": {
@@ -9653,7 +9652,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day",
         "caption": "Christmas Day · Սուրբ Ծնունդ",
         "description": "基督教传统中的冬日团聚节日，常见灯饰、松枝、礼物与家庭餐桌。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -9663,9 +9662,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9719,7 +9718,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Eve (Orthodox)",
         "caption": "Christmas Eve (Orthodox) · Božić (za pravoslavce)",
         "description": "东正教圣诞前夜按儒略历传统迎接圣诞，巴尔干等地常有家庭晚餐、橡木枝和教堂礼仪。",
-        "motif": "templeBells",
+        "motif": "lotusMandala",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -9730,10 +9729,12 @@ window.YearCalendarHolidayCache = {
         "priority": 67,
         "tags": [
           "religious",
+          "botanical",
+          "culture",
           "heritage",
-          "light",
           "celebration",
-          "sky"
+          "sky",
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9753,7 +9754,7 @@ window.YearCalendarHolidayCache = {
         "title": "Epiphany",
         "caption": "Epiphany · Epifania",
         "description": "主显节源自基督教传统，纪念耶稣向世人显现，在许多地方也与三王来朝、游行和礼物习俗相连。",
-        "motif": "templeBells",
+        "motif": "ancestralTable",
         "gradient": [
           "#10251f",
           "#4f2c31",
@@ -9763,8 +9764,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e65b5b",
         "priority": 65,
         "tags": [
+          "remembrance",
           "religious",
-          "heritage",
           "light"
         ],
         "source": {
@@ -9785,7 +9786,7 @@ window.YearCalendarHolidayCache = {
         "title": "Army Day",
         "caption": "Army Day · Iraq",
         "description": "纪念伊拉克军队的建立，以阅兵和官方仪式致敬武装部队。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -9795,8 +9796,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -9816,7 +9817,7 @@ window.YearCalendarHolidayCache = {
         "title": "Epiphany",
         "caption": "Epiphany · San Marino",
         "description": "主显节源自基督教传统，纪念耶稣向世人显现，在许多地方也与三王来朝、游行和礼物习俗相连。",
-        "motif": "templeBells",
+        "motif": "stainedGlass",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -9848,7 +9849,7 @@ window.YearCalendarHolidayCache = {
         "title": "Orthodox Christmas Eve",
         "caption": "Orthodox Christmas Eve · Badnji dan",
         "description": "东正教圣诞前夜按儒略历传统迎接圣诞，巴尔干等地常有家庭晚餐、橡木枝和教堂礼仪。",
-        "motif": "templeBells",
+        "motif": "ancestralTable",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -9858,8 +9859,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 64,
         "tags": [
+          "remembrance",
           "religious",
-          "heritage",
           "light",
           "celebration",
           "sky"
@@ -9882,7 +9883,7 @@ window.YearCalendarHolidayCache = {
         "title": "Epiphany",
         "caption": "Epiphany · Día de Reyes / Epifanía del Señor",
         "description": "主显节源自基督教传统，纪念耶稣向世人显现，在许多地方也与三王来朝、游行和礼物习俗相连。",
-        "motif": "templeBells",
+        "motif": "stainedGlass",
         "gradient": [
           "#211619",
           "#63362a",
@@ -9948,7 +9949,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Orthodox)",
         "caption": "Christmas Day (Orthodox) · Каляды праваслаўныя",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "templeBells",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -9958,10 +9959,11 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "religious",
-          "heritage",
+          "memorial",
           "light",
-          "celebration"
+          "winter",
+          "celebration",
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10014,7 +10016,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint John the Baptist Day",
         "caption": "Saint John the Baptist Day · Romania",
         "description": "纪念施洗约翰，在东正教圣诞节次日以礼拜和家庭聚会庆祝。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -10024,9 +10026,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 64,
         "tags": [
-          "religious",
+          "literature",
+          "culture",
           "heritage",
-          "light"
+          "religious"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -10049,7 +10052,7 @@ window.YearCalendarHolidayCache = {
         "title": "Victory over Genocide Day",
         "caption": "Victory over Genocide Day · ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍",
         "description": "纪念1979年推翻红色高棉政权，是柬埔寨重要的国家纪念日。",
-        "motif": "laurelTorch",
+        "motif": "cityParade",
         "gradient": [
           "#151515",
           "#55302d",
@@ -10060,8 +10063,8 @@ window.YearCalendarHolidayCache = {
         "priority": 61,
         "tags": [
           "civic",
-          "remembrance",
-          "light"
+          "celebration",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10114,7 +10117,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Orthodox)",
         "caption": "Christmas Day (Orthodox) · ልደተ-ለእግዚእነ/ ገና",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "templeBells",
+        "motif": "candle",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -10124,10 +10127,11 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "religious",
-          "heritage",
+          "memorial",
           "light",
-          "celebration"
+          "winter",
+          "celebration",
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10147,7 +10151,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Orthodox)",
         "caption": "Christmas Day (Orthodox) · ქრისტეშობა",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "templeBells",
+        "motif": "lotusMandala",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -10158,8 +10162,9 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "religious",
+          "botanical",
+          "culture",
           "heritage",
-          "light",
           "celebration"
         ],
         "source": {
@@ -10182,7 +10187,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Orthodox)",
         "caption": "Christmas Day (Orthodox) · Craciun pe stil Vechi (Orthodox Christmas)",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "templeBells",
+        "motif": "stainedGlass",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -10215,7 +10220,7 @@ window.YearCalendarHolidayCache = {
         "title": "Birth of Jesus Christ (Christmas in the old style)",
         "caption": "Birth of Jesus Christ (Christmas in the old style) · Moldova",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "fireworks",
+        "motif": "lanterns",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -10225,9 +10230,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 69,
         "tags": [
-          "sky",
+          "light",
           "celebration",
-          "light"
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -10250,7 +10255,7 @@ window.YearCalendarHolidayCache = {
         "title": "Christmas Day (Orthodox)",
         "caption": "Christmas Day (Orthodox) · Božić",
         "description": "东正教圣诞节按儒略历传统在1月庆祝，礼拜、家庭餐桌和圣歌把冬季节期延续到新年之后。",
-        "motif": "templeBells",
+        "motif": "crescentLantern",
         "gradient": [
           "#101827",
           "#2d4436",
@@ -10260,9 +10265,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 64,
         "tags": [
+          "islamic",
           "religious",
-          "heritage",
           "light",
+          "sky",
           "celebration"
         ],
         "source": {
@@ -10285,7 +10291,7 @@ window.YearCalendarHolidayCache = {
         "title": "Martyrs' Day",
         "caption": "Martyrs' Day · Día de los Mártires",
         "description": "巴拿马烈士日纪念1964年运河区旗帜冲突中的遇难者，是国家主权和反殖民记忆中的重要日子。",
-        "motif": "doveGarland",
+        "motif": "laurelTorch",
         "gradient": [
           "#101827",
           "#2e3d51",
@@ -10295,9 +10301,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d8c070",
         "priority": 61,
         "tags": [
+          "civic",
           "remembrance",
-          "light",
-          "civic"
+          "light"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10385,7 +10391,7 @@ window.YearCalendarHolidayCache = {
         "title": "Coming of Age Day",
         "caption": "Coming of Age Day · 成人の日",
         "description": "祝贺年轻人进入成年阶段的节日，各地举行仪式，参加者常穿礼服或和服。",
-        "motif": "sunRibbons",
+        "motif": "grain",
         "gradient": [
           "#171318",
           "#4b1f2a",
@@ -10395,8 +10401,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d94a4d",
         "priority": 71,
         "tags": [
-          "sun",
-          "celebration"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10448,7 +10454,7 @@ window.YearCalendarHolidayCache = {
         "title": "Epiphany",
         "caption": "Epiphany · Día de los Reyes Magos",
         "description": "主显节源自基督教传统，纪念耶稣向世人显现，在许多地方也与三王来朝、游行和礼物习俗相连。",
-        "motif": "templeBells",
+        "motif": "stainedGlass",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10518,7 +10524,7 @@ window.YearCalendarHolidayCache = {
         "title": "Majority Rule Day",
         "caption": "Majority Rule Day · Bahamas",
         "description": "巴哈马多数统治日纪念1967年多数黑人政府上台，被视为政治平等和通往独立的重要转折。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10528,8 +10534,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10549,7 +10556,7 @@ window.YearCalendarHolidayCache = {
         "title": "Birthday of Eugenio María de Hostos",
         "caption": "Birthday of Eugenio María de Hostos · Natalicio de Eugenio María de Hostos",
         "description": "纪念波多黎各教育家、思想家德奥斯托斯，他倡导普及教育、反殖民与加勒比联合。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10559,8 +10566,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10582,7 +10590,7 @@ window.YearCalendarHolidayCache = {
         "title": "Amazigh New Year",
         "caption": "Amazigh New Year · Algeria",
         "description": "标记北非柏柏尔历的新年，家庭餐食、谷物和土地祝福带有农业季节的意味。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -10592,9 +10600,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10647,7 +10655,7 @@ window.YearCalendarHolidayCache = {
         "title": "Liberation Day",
         "caption": "Liberation Day · Togo",
         "description": "纪念1963年的政治转折，是多哥国家历史记忆中的重要日子。",
-        "motif": "laurelTorch",
+        "motif": "oliveBranches",
         "gradient": [
           "#151515",
           "#55302d",
@@ -10657,9 +10665,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 65,
         "tags": [
-          "civic",
-          "remembrance",
-          "light"
+          "heritage",
+          "botanical",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10679,7 +10687,7 @@ window.YearCalendarHolidayCache = {
         "title": "Democracy Day",
         "caption": "Democracy Day · Dia da Democracia",
         "description": "回顾多党民主制度的确立与公民参与，是佛得角的民主纪念日。",
-        "motif": "maritimeFlags",
+        "motif": "cityParade",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -10689,10 +10697,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 61,
         "tags": [
-          "maritime",
-          "water",
           "civic",
-          "island"
+          "celebration",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10712,7 +10719,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -10722,10 +10729,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 58,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -10755,7 +10761,7 @@ window.YearCalendarHolidayCache = {
         "title": "Amazigh New Year",
         "caption": "Amazigh New Year · Id Yennayer",
         "description": "标记北非柏柏尔历的新年，家庭餐食、谷物和土地祝福带有农业季节的意味。",
-        "motif": "fireworks",
+        "motif": "cityParade",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -10765,9 +10771,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 69,
         "tags": [
-          "sky",
+          "civic",
           "celebration",
-          "light"
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10889,7 +10895,7 @@ window.YearCalendarHolidayCache = {
         "title": "John Chilembwe Day",
         "caption": "John Chilembwe Day · Malawi",
         "description": "纪念1915年反抗殖民统治的牧师奇伦布韦，他被视为独立精神的先驱。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10899,8 +10905,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10920,7 +10926,7 @@ window.YearCalendarHolidayCache = {
         "title": "St Amaro's Day",
         "caption": "St Amaro's Day · Portugal",
         "description": "葡萄牙部分地方在圣阿马罗日举行守护圣人礼仪和社区活动，常与冬季市镇传统相连。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10930,8 +10936,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 58,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -10956,7 +10963,7 @@ window.YearCalendarHolidayCache = {
         "title": "Teacher's Day",
         "caption": "Teacher's Day · Día del Maestro",
         "description": "委内瑞拉教师节纪念教育工作者和公共教育传统，学校活动常围绕感谢教师和知识传递展开。",
-        "motif": "bookPress",
+        "motif": "starfield",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -10966,9 +10973,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f2f0d6",
         "priority": 56,
         "tags": [
-          "literature",
-          "culture",
-          "heritage"
+          "sky",
+          "light",
+          "literature"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -10990,7 +10997,7 @@ window.YearCalendarHolidayCache = {
         "title": "Laurent-Désiré Kabila Assassination",
         "caption": "Laurent-Désiré Kabila Assassination · DR Congo",
         "description": "纪念前总统卡比拉遇刺，这一天也标记着该国战争、政权更替与政治史的关键转折。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11000,8 +11007,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11023,7 +11031,7 @@ window.YearCalendarHolidayCache = {
         "title": "St Anthony's Day",
         "caption": "St Anthony's Day · Switzerland",
         "description": "瑞士部分地方的圣安东尼日纪念旷野圣安东尼，冬季礼仪中常带有守护牲畜和乡村传统的意味。",
-        "motif": "wovenPattern",
+        "motif": "bookPress",
         "gradient": [
           "#151b27",
           "#4d2727",
@@ -11033,8 +11041,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0f0f2",
         "priority": 65,
         "tags": [
+          "literature",
           "culture",
-          "civic"
+          "heritage"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -11060,7 +11069,7 @@ window.YearCalendarHolidayCache = {
         "title": "World Religion Day",
         "caption": "World Religion Day · Suriname",
         "description": "强调多宗教社会中的理解与共处，也呼应印度教、伊斯兰教、基督教等多元传统。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11070,8 +11079,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11157,7 +11167,7 @@ window.YearCalendarHolidayCache = {
         "title": "Martin Luther King Jr. Day",
         "caption": "Martin Luther King Jr. Day · Northern Mariana Islands",
         "description": "马丁·路德·金纪念日纪念美国民权运动领袖，强调平等、非暴力、公共服务和社会正义。",
-        "motif": "maritimeFlags",
+        "motif": "tropicalBloom",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11167,10 +11177,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
-          "water",
-          "civic",
-          "island"
+          "island",
+          "botanical",
+          "water"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11190,7 +11199,7 @@ window.YearCalendarHolidayCache = {
         "title": "Martin Luther King, Jr. Day",
         "caption": "Martin Luther King, Jr. Day · United States Virgin Islands",
         "description": "马丁·路德·金纪念日纪念美国民权运动领袖，强调平等、非暴力、公共服务和社会正义。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11200,10 +11209,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11223,7 +11230,7 @@ window.YearCalendarHolidayCache = {
         "title": "Martin Luther King, Jr. Day",
         "caption": "Martin Luther King, Jr. Day · Natalicio de Martin Luther King, Jr.",
         "description": "波多黎各的马丁·路德·金纪念日沿用美国联邦民权纪念传统，强调非暴力、平等和公共服务。",
-        "motif": "wovenPattern",
+        "motif": "marketBanners",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11233,8 +11240,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "market",
+          "celebration",
+          "folk"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11386,7 +11394,7 @@ window.YearCalendarHolidayCache = {
         "title": "Armed Forces Day",
         "caption": "Armed Forces Day · Mali",
         "description": "以阅兵和官方仪式致敬武装部队，是马里的建军纪念日。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11396,8 +11404,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11417,7 +11426,7 @@ window.YearCalendarHolidayCache = {
         "title": "Heroes' Day",
         "caption": "Heroes' Day · Dia da Heróis Nacional",
         "description": "纪念独立运动中的英雄，缅怀为佛得角解放付出的人。",
-        "motif": "maritimeFlags",
+        "motif": "rainGarden",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11427,10 +11436,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 61,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical",
+          "seasonal"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11450,7 +11458,7 @@ window.YearCalendarHolidayCache = {
         "title": "Municipal holiday",
         "caption": "Municipal holiday · Portugal",
         "description": "葡萄牙各市镇的假日，分别纪念守护圣人、建城传统或地方历史，日期与习俗随城市而变。",
-        "motif": "lotusMandala",
+        "motif": "candle",
         "gradient": [
           "#171427",
           "#4c3652",
@@ -11460,10 +11468,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#87c9b7",
         "priority": 58,
         "tags": [
-          "religious",
-          "botanical",
-          "culture",
-          "heritage"
+          "memorial",
+          "light",
+          "winter"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -11521,7 +11528,7 @@ window.YearCalendarHolidayCache = {
         "title": "Meinrad Day",
         "caption": "Meinrad Day · Switzerland",
         "description": "纪念与艾因西德伦修道传统相关的隐修圣人迈因拉德，带有朝圣与修道院记忆。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#151b27",
           "#4d2727",
@@ -11531,8 +11538,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0f0f2",
         "priority": 65,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -11557,7 +11564,7 @@ window.YearCalendarHolidayCache = {
         "title": "Errol Barrow Day",
         "caption": "Errol Barrow Day · Barbados",
         "description": "纪念独立时期的总理巴罗，他被视为现代国家建构与独立道路的关键人物。",
-        "motif": "maritimeFlags",
+        "motif": "cityParade",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11567,10 +11574,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
-          "water",
           "civic",
-          "island"
+          "celebration",
+          "procession"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11590,7 +11596,7 @@ window.YearCalendarHolidayCache = {
         "title": "Our Lady of Altagracia",
         "caption": "Our Lady of Altagracia · Día de Nuestra Señora de la Altagracia",
         "description": "多米尼加阿尔塔格拉西亚圣母日纪念国家守护圣母，许多信众会前往伊圭圣殿朝圣和祈祷。",
-        "motif": "cityParade",
+        "motif": "streamers",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -11601,8 +11607,7 @@ window.YearCalendarHolidayCache = {
         "priority": 61,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11624,7 +11629,7 @@ window.YearCalendarHolidayCache = {
         "title": "St Vincent's Day",
         "caption": "St Vincent's Day · Portugal",
         "description": "葡萄牙部分地方的圣文森特日纪念里斯本守护圣人，礼仪、地方市集和城市传统常在冬季展开。",
-        "motif": "wovenPattern",
+        "motif": "paperCut",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11634,8 +11639,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 58,
         "tags": [
-          "culture",
-          "civic"
+          "civic",
+          "celebration",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -11663,7 +11669,7 @@ window.YearCalendarHolidayCache = {
         "title": "Bounty Day",
         "caption": "Bounty Day · Pitcairn Islands",
         "description": "纪念1790年邦蒂号在岛边被焚毁，是皮特凯恩岛共同体起源的纪念日。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11673,10 +11679,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11731,7 +11735,7 @@ window.YearCalendarHolidayCache = {
         "title": "Union Day/Small Union",
         "caption": "Union Day/Small Union · Unirea Principatelor Române/Mica Unire",
         "description": "纪念1859年摩尔达维亚与瓦拉几亚在同一君主下联合，是现代罗马尼亚形成的重要一步。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11741,8 +11745,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11762,7 +11767,7 @@ window.YearCalendarHolidayCache = {
         "title": "Day of the Unification of the Romanian Principalities",
         "caption": "Day of the Unification of the Romanian Principalities · Romania",
         "description": "纪念1859年摩尔达维亚与瓦拉几亚在同一君主下联合，是现代罗马尼亚形成的重要一步。",
-        "motif": "wovenPattern",
+        "motif": "folkEmbroidery",
         "gradient": [
           "#171822",
           "#4d3d32",
@@ -11772,8 +11777,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#78bde8",
         "priority": 61,
         "tags": [
-          "culture",
-          "civic"
+          "folk",
+          "heritage",
+          "culture"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -11798,7 +11804,7 @@ window.YearCalendarHolidayCache = {
         "title": "National Heroes Day",
         "caption": "National Heroes Day · Cayman Islands",
         "description": "纪念开曼群岛的国家英雄，以仪式和社区活动致敬他们的贡献。",
-        "motif": "maritimeFlags",
+        "motif": "tropicalBloom",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -11808,10 +11814,10 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 73,
         "tags": [
-          "maritime",
+          "island",
+          "botanical",
           "water",
-          "civic",
-          "island"
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11831,7 +11837,7 @@ window.YearCalendarHolidayCache = {
         "title": "Revolution Day 2011 / National Police Day",
         "caption": "Revolution Day 2011 / National Police Day · عيد الثورة 25 يناير",
         "description": "埃及这一天同时关联1952年伊斯梅利亚警察抵抗记忆和2011年1月25日革命，政治含义浓重。",
-        "motif": "cityParade",
+        "motif": "tricolor",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -11842,8 +11848,7 @@ window.YearCalendarHolidayCache = {
         "priority": 69,
         "tags": [
           "civic",
-          "celebration",
-          "procession"
+          "celebration"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11863,7 +11868,7 @@ window.YearCalendarHolidayCache = {
         "title": "Wellington Anniversary Day",
         "caption": "Wellington Anniversary Day · New Zealand",
         "description": "惠灵顿周年纪念日是新西兰地方假日，纪念地区历史、港口城市传统和社区生活。",
-        "motif": "wovenPattern",
+        "motif": "grain",
         "gradient": [
           "#101d34",
           "#293f5d",
@@ -11873,8 +11878,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 64,
         "tags": [
-          "culture",
-          "civic"
+          "botanical",
+          "harvest"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -11958,7 +11963,7 @@ window.YearCalendarHolidayCache = {
         "title": "Day of the International (de jure) Recognition of the Republic of Latvia",
         "caption": "Day of the International (de jure) Recognition of the Republic of Latvia · Latvijas Republikas starptautiskās (de jure) atzīšanas diena",
         "description": "纪念1921年共和国获得国际承认，是建国历程中的外交节点。",
-        "motif": "cityParade",
+        "motif": "sportsMedals",
         "gradient": [
           "#101d34",
           "#4a2432",
@@ -11968,9 +11973,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e85a63",
         "priority": 64,
         "tags": [
-          "civic",
+          "sports",
           "celebration",
-          "procession",
+          "civic",
           "sky",
           "light"
         ],
@@ -11992,7 +11997,7 @@ window.YearCalendarHolidayCache = {
         "title": "Australia Day",
         "caption": "Australia Day · Christmas Island",
         "description": "澳大利亚的国家纪念日，既有庆祝国家身份的活动，也伴随对历史记忆与原住民处境的讨论。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -12002,10 +12007,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -12057,7 +12060,7 @@ window.YearCalendarHolidayCache = {
         "title": "Australia Day",
         "caption": "Australia Day · Cocos (Keeling) Islands",
         "description": "澳大利亚的国家纪念日，既有庆祝国家身份的活动，也伴随对历史记忆与原住民处境的讨论。",
-        "motif": "maritimeFlags",
+        "motif": "waterFlowers",
         "gradient": [
           "#0c2635",
           "#255d70",
@@ -12067,10 +12070,8 @@ window.YearCalendarHolidayCache = {
         "secondary": "#f0c95c",
         "priority": 65,
         "tags": [
-          "maritime",
           "water",
-          "civic",
-          "island"
+          "botanical"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -12090,7 +12091,7 @@ window.YearCalendarHolidayCache = {
         "title": "Liberation Day",
         "caption": "Liberation Day · Uganda",
         "description": "乌干达解放日纪念1986年全国抵抗运动取得政权的历史节点，官方仪式常围绕国家重建叙事展开。",
-        "motif": "laurelTorch",
+        "motif": "sportsMedals",
         "gradient": [
           "#151515",
           "#55302d",
@@ -12100,9 +12101,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#d65345",
         "priority": 65,
         "tags": [
-          "civic",
-          "remembrance",
-          "light"
+          "sports",
+          "celebration",
+          "civic"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -12190,7 +12191,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint Dévote's Day",
         "caption": "Saint Dévote's Day · Monaco",
         "description": "摩纳哥圣德沃塔日纪念国家守护圣人，港口小船焚烧仪式、弥撒和王室参与让节日极具地方辨识度。",
-        "motif": "stainedGlass",
+        "motif": "lotusMandala",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -12201,8 +12202,9 @@ window.YearCalendarHolidayCache = {
         "priority": 64,
         "tags": [
           "religious",
-          "heritage",
-          "light"
+          "botanical",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "OpenHolidays",
@@ -12225,7 +12227,7 @@ window.YearCalendarHolidayCache = {
         "title": "Saint Devota's Day",
         "caption": "Saint Devota's Day · La Sainte Dévote",
         "description": "摩纳哥圣德沃塔日纪念国家守护圣人，港口小船焚烧仪式、弥撒和王室参与让节日极具地方辨识度。",
-        "motif": "stainedGlass",
+        "motif": "starfield",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -12235,9 +12237,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 61,
         "tags": [
-          "religious",
-          "heritage",
-          "light"
+          "sky",
+          "light",
+          "religious"
         ],
         "source": {
           "provider": "Nager.Date",
@@ -12292,7 +12294,7 @@ window.YearCalendarHolidayCache = {
         "title": "Buckley's Uprising Day",
         "caption": "Buckley's Uprising Day · Saint Kitts and Nevis",
         "description": "纪念圣基茨历史上的反抗事件，回望争取自由与权利的地方记忆。",
-        "motif": "stainedGlass",
+        "motif": "bookPress",
         "gradient": [
           "#101a34",
           "#4a2734",
@@ -12302,9 +12304,9 @@ window.YearCalendarHolidayCache = {
         "secondary": "#e87a94",
         "priority": 65,
         "tags": [
-          "religious",
-          "heritage",
-          "light"
+          "literature",
+          "culture",
+          "heritage"
         ],
         "source": {
           "provider": "Nager.Date",

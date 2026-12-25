@@ -32,7 +32,38 @@ const MOTIF_ALTERNATIVES = {
   musicWaves: ["streamers", "marketBanners", "cityParade", "carnivalMasks", "sunRibbons"],
   cosmicObservatory: ["starfield", "moonOrbit", "aurora", "paperKites", "stainedGlass"],
   gardenGate: ["springBuds", "rainGarden", "petals", "tropicalBloom", "oliveBranches"],
-  oceanCompass: ["maritimeFlags", "waterFlowers", "rainGarden", "paperKites", "sunRibbons"]
+  oceanCompass: ["maritimeFlags", "waterFlowers", "rainGarden", "paperKites", "sunRibbons"],
+  dragonDance: ["lanterns", "paperCut", "carnivalMasks", "marketBanners", "fireworks"],
+  springBuds: ["gardenGate", "petals", "rainGarden", "waterFlowers", "paperKites"],
+  candle: ["doveGarland", "lanterns", "snow", "teaSteam", "stainedGlass"],
+  moonOrbit: ["starfield", "crescentLantern", "cosmicObservatory", "aurora", "tanabata"],
+  rainGarden: ["waterFlowers", "gardenGate", "springBuds", "oceanCompass", "paperKites"],
+  harvestSheaves: ["grain", "marketBanners", "sunRibbons", "oliveBranches", "folkEmbroidery"],
+  paperCut: ["dragonDance", "folkEmbroidery", "lanterns", "cityParade", "tricolor"],
+  teaSteam: ["candle", "grain", "lanterns", "snow", "bookPress"],
+  crescentLantern: ["lanterns", "starfield", "moonOrbit", "desertGeometry", "stainedGlass"],
+  lotusMandala: ["templeBells", "petals", "stainedGlass", "folkEmbroidery", "candle"],
+  templeBells: ["stainedGlass", "lotusMandala", "candle", "ancestralTable", "crescentLantern"],
+  carnivalMasks: ["streamers", "musicWaves", "cityParade", "marketBanners", "dragonDance"],
+  folkEmbroidery: ["wovenPattern", "paperCut", "oliveBranches", "mountainFlags", "marketBanners"],
+  maritimeFlags: ["oceanCompass", "waterFlowers", "tropicalBloom", "rainGarden", "cityParade"],
+  desertGeometry: ["crescentLantern", "grain", "sunRibbons", "wovenPattern", "starfield"],
+  tropicalBloom: ["waterFlowers", "gardenGate", "maritimeFlags", "springBuds", "petals"],
+  oliveBranches: ["doveGarland", "laurelTorch", "gardenGate", "bookPress", "springBuds"],
+  laurelTorch: ["cityParade", "oliveBranches", "sportsMedals", "candle", "doveGarland"],
+  sportsMedals: ["cityParade", "laurelTorch", "sunRibbons", "streamers", "fireworks"],
+  bookPress: ["stainedGlass", "wovenPattern", "teaSteam", "oliveBranches", "starfield"],
+  marketBanners: ["streamers", "carnivalMasks", "grain", "lanterns", "paperKites"],
+  ancestralTable: ["marigold", "candle", "doveGarland", "templeBells", "petals"],
+  doveGarland: ["candle", "oliveBranches", "laurelTorch", "petals", "stainedGlass"],
+  stainedGlass: ["templeBells", "candle", "lotusMandala", "starfield", "bookPress"],
+  aurora: ["starfield", "snow", "mountainFlags", "cosmicObservatory", "moonOrbit"],
+  grain: ["harvestSheaves", "teaSteam", "marketBanners", "sunRibbons", "wovenPattern"],
+  marigold: ["ancestralTable", "candle", "carnivalMasks", "lotusMandala", "petals"],
+  clover: ["springBuds", "gardenGate", "petals", "oliveBranches", "sunRibbons"],
+  pumpkin: ["candle", "fireworks", "starfield", "moonOrbit", "carnivalMasks"],
+  tricolor: ["cityParade", "streamers", "laurelTorch", "maritimeFlags", "paperCut"],
+  tanabata: ["starfield", "moonOrbit", "paperKites", "cosmicObservatory", "lanterns"]
 };
 
 function diversityPenalty(theme, avoidMotifs = []) {
@@ -101,7 +132,7 @@ function diversifyRecentMotif(theme, avoidMotifs = [], date, index) {
   const recentMotifs = recentMotifSet(avoidMotifs);
   if (!recentMotifs.has(theme.motif)) return theme;
 
-  const veryRecentIndex = avoidMotifs.slice(-2).lastIndexOf(theme.motif);
+  const veryRecentIndex = avoidMotifs.slice(-3).lastIndexOf(theme.motif);
   if (veryRecentIndex === -1) return theme;
 
   const monthMotifs = SELECTOR_MONTH_MOTIF_ROTATION[date.getMonth()] || [];
@@ -118,9 +149,9 @@ function diversifyRecentMotif(theme, avoidMotifs = [], date, index) {
       SELECTOR_RANKING_RULES.isAllowedMotifSubstitution(theme, motif, SELECTOR_MOTIF_TAGS)
     ));
 
-  if (uniqueAlternatives.length < 3) return theme;
+  if (uniqueAlternatives.length < 2) return theme;
 
-  const shouldDiversify = selectorThemeVariant(theme, 100, index + 23) < 65;
+  const shouldDiversify = selectorThemeVariant(theme, 100, index + 23) < 75;
   if (!shouldDiversify) return theme;
 
   const motif = uniqueAlternatives[(selectorThemeVariant(theme, uniqueAlternatives.length, index + 11)) % uniqueAlternatives.length];
@@ -139,10 +170,16 @@ function candidateThemesForDate(date) {
 
   for (const [holidayDate, title, caption, motif, gradient, accent, secondary, priority] of SELECTOR_FIXED_HOLIDAYS) {
     if (md === holidayDate) {
+      const alternatives = MOTIF_ALTERNATIVES[motif] || [];
+      const pool = [motif, motif, ...alternatives];
+      const salt = date.getFullYear() * 100 + date.getMonth() + 1;
+      const rotatedMotif = alternatives.length
+        ? pool[selectorThemeVariant({ title, motif }, pool.length, salt) % pool.length]
+        : motif;
       addCandidateIfDistinct(candidates, selectorCreateTheme({
         title,
         caption,
-        motif,
+        motif: rotatedMotif,
         gradient,
         accent,
         secondary,

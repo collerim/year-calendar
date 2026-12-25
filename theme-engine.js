@@ -209,13 +209,49 @@ function hasTag(theme, tag) {
   return theme.tags && theme.tags.includes(tag);
 }
 
-function themeVariant(theme, modulo, salt = 0) {
-  const text = `${theme.title}:${theme.motif}:${salt}`;
+function hashString(text) {
   let hash = 0;
   for (let i = 0; i < text.length; i++) {
     hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
   }
-  return hash % modulo;
+  return hash;
+}
+
+function dateKeyForVariant(date) {
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+}
+
+function themeVariant(theme, modulo, salt = 0, date = null) {
+  const text = `${theme.title}:${theme.motif}:${salt}${date ? `:${dateKeyForVariant(date)}` : ""}`;
+  return hashString(text) % modulo;
+}
+
+function dateVariant(date, modulo, salt = 0) {
+  if (!date) return 0;
+  return hashString(`${dateKeyForVariant(date)}:${salt}`) % modulo;
+}
+
+const DEFAULT_COMPOSITION = Object.freeze({
+  dateKey: "",
+  layout: 0,
+  anchor: 0,
+  density: 1,
+  accentLead: 0,
+  motifVariant: 0
+});
+
+function compositionForDate(theme, date) {
+  if (!date) return DEFAULT_COMPOSITION;
+  return {
+    dateKey: dateKeyForVariant(date),
+    layout: dateVariant(date, 4, 11),
+    anchor: dateVariant(date, 4, 23),
+    density: dateVariant(date, 3, 37),
+    accentLead: dateVariant(date, 3, 53),
+    motifVariant: themeVariant(theme, 4, 71, date),
+    atmosphereVariant: themeVariant(theme, 7, 8, date),
+    ornamentVariant: themeVariant(theme, 9, 0, date)
+  };
 }
 
 function applyCulturalPalette(theme) {
@@ -237,8 +273,8 @@ function applyCulturalPalette(theme) {
 function applyPaletteAtmosphere(theme, date, index) {
   const tint = PALETTE_ATMOSPHERES[(dayOfYearForTheme(date) + themeVariant(theme, PALETTE_ATMOSPHERES.length) + index * 7) % PALETTE_ATMOSPHERES.length];
   const warmTint = PALETTE_ATMOSPHERES[(dayOfYearForTheme(date) * 3 + themeVariant(theme, PALETTE_ATMOSPHERES.length, 4)) % PALETTE_ATMOSPHERES.length];
-  const culturalWeight = theme.source?.countryCode || /christmas|halloween|valentine|thanksgiving/i.test(theme.title) ? 0.12 : 0.22;
-  const accentWeight = theme.source?.countryCode ? 0.1 : 0.18;
+  const culturalWeight = theme.source?.countryCode || /christmas|halloween|valentine|thanksgiving/i.test(theme.title) ? 0.24 : 0.38;
+  const accentWeight = theme.source?.countryCode ? 0.16 : 0.26;
 
   return {
     ...theme,
@@ -528,7 +564,9 @@ globalThis.ThemeEngineInternals = {
   FLOATING_RULES,
   applyPaletteAtmosphere,
   cachedHolidayThemes,
+  compositionForDate,
   createTheme,
+  dateVariant,
   fallbackThemes,
   monthDay,
   seedForDate,

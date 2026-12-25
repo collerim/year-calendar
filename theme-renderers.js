@@ -1,43 +1,97 @@
 // Core canvas rendering helpers for year-calendar themes.
 
-function drawDailyThemeBackground(ctx, theme, width, height) {
-  const bg = ctx.createLinearGradient(0, 0, width, height);
-  bg.addColorStop(0, theme.gradient[0]);
-  bg.addColorStop(0.5, theme.gradient[1]);
-  bg.addColorStop(1, theme.gradient[2]);
-  ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, width, height);
+let THEME_ALPHA_BOOST = 1;
 
-  drawAtmosphericColorField(ctx, theme, width, height);
+function drawDailyThemeBackground(ctx, theme, width, height, composition = null) {
+  const comp = composition || {};
+  const previousBoost = THEME_ALPHA_BOOST;
+  THEME_ALPHA_BOOST = 1.45 + (comp.density ?? 1) * 0.25;
+  try {
+    const bg = ctx.createLinearGradient(0, 0, width, height);
+    bg.addColorStop(0, theme.gradient[0]);
+    bg.addColorStop(0.5, theme.gradient[1]);
+    bg.addColorStop(1, theme.gradient[2]);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, width, height);
 
-  ctx.fillStyle = THEME_CONFIG.overlay;
-  ctx.fillRect(0, 0, width, height);
+    drawAtmosphericColorField(ctx, theme, width, height, comp);
 
-  drawSoftGlow(ctx, 215, 250, 300, theme.accent, 0.1);
-  drawSoftGlow(ctx, 1100, 2480, 360, theme.secondary, 0.1);
+    ctx.fillStyle = THEME_CONFIG.overlay;
+    ctx.fillRect(0, 0, width, height);
 
-  const glow = ctx.createRadialGradient(width / 2, height * 0.2, 0, width / 2, height * 0.2, height * 0.75);
-  glow.addColorStop(0, hexToRgba(theme.accent, 0.22));
-  glow.addColorStop(0.58, hexToRgba(theme.secondary, 0.05));
-  glow.addColorStop(1, "rgba(0,0,0,0)");
-  ctx.fillStyle = glow;
-  ctx.fillRect(0, 0, width, height);
+    drawCompositionWash(ctx, theme, width, height, comp);
 
-  drawThemeDecorations(ctx, theme, width, height);
+    const [primaryGlow, secondaryGlow] = glowPointsForComposition(width, height, comp);
+    drawSoftGlow(ctx, primaryGlow.x, primaryGlow.y, 320, theme.accent, 0.12);
+    drawSoftGlow(ctx, secondaryGlow.x, secondaryGlow.y, 380, theme.secondary, 0.12);
+
+    const glow = ctx.createRadialGradient(primaryGlow.x, primaryGlow.y, 0, primaryGlow.x, primaryGlow.y, height * 0.75);
+    glow.addColorStop(0, hexToRgba(theme.accent, 0.22));
+    glow.addColorStop(0.58, hexToRgba(theme.secondary, 0.05));
+    glow.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, width, height);
+
+    drawThemeDecorations(ctx, theme, width, height, comp);
+  } finally {
+    THEME_ALPHA_BOOST = previousBoost;
+  }
 }
 
-function drawAtmosphericColorField(ctx, theme, width, height) {
-  const variant = themeVariant(theme, 7, 8);
+function glowPointsForComposition(width, height, comp) {
+  const anchor = comp.anchor ?? 0;
+  const left = width * 0.2;
+  const right = width * 0.8;
+  const top = height * 0.11;
+  const bottom = height * 0.89;
+  const primary = [
+    { x: left, y: top },
+    { x: right, y: top },
+    { x: left, y: bottom },
+    { x: right, y: bottom }
+  ][anchor];
+  return [primary, { x: width - primary.x, y: height - primary.y }];
+}
 
-  const topWash = ctx.createRadialGradient(width * 0.22, height * 0.08, 0, width * 0.22, height * 0.08, height * 0.58);
-  topWash.addColorStop(0, hexToRgba(theme.accent, 0.22));
+function drawCompositionWash(ctx, theme, width, height, comp) {
+  const primary = glowPointsForComposition(width, height, comp)[0];
+  const leadColor = (comp.accentLead ?? 0) === 1 ? theme.secondary : theme.accent;
+  const supportColor = leadColor === theme.accent ? theme.secondary : theme.accent;
+
+  const wash = ctx.createRadialGradient(primary.x, primary.y, 0, primary.x, primary.y, height * 0.52);
+  wash.addColorStop(0, hexToRgba(leadColor, 0.13));
+  wash.addColorStop(0.52, hexToRgba(supportColor, 0.05));
+  wash.addColorStop(1, "rgba(0,0,0,0)");
+  ctx.fillStyle = wash;
+  ctx.fillRect(0, 0, width, height);
+
+  const angle = ((comp.layout ?? 0) % 2 === 0 ? -18 : 18) * Math.PI / 180;
+  const bandY = height * (0.26 + (comp.layout ?? 0) * 0.11);
+  ctx.save();
+  ctx.translate(width / 2, bandY);
+  ctx.rotate(angle);
+  const band = ctx.createLinearGradient(0, -320, 0, 320);
+  band.addColorStop(0, "rgba(0,0,0,0)");
+  band.addColorStop(0.5, hexToRgba(supportColor, 0.065));
+  band.addColorStop(1, "rgba(0,0,0,0)");
+  ctx.fillStyle = band;
+  ctx.fillRect(-width, -320, width * 2, 640);
+  ctx.restore();
+}
+
+function drawAtmosphericColorField(ctx, theme, width, height, comp = {}) {
+  const variant = comp.atmosphereVariant ?? themeVariant(theme, 7, 8);
+
+  const [primaryGlow] = glowPointsForComposition(width, height, comp);
+  const topWash = ctx.createRadialGradient(primaryGlow.x, primaryGlow.y, 0, primaryGlow.x, primaryGlow.y, height * 0.58);
+  topWash.addColorStop(0, hexToRgba(theme.accent, 0.20));
   topWash.addColorStop(0.52, hexToRgba(theme.gradient[1], 0.08));
   topWash.addColorStop(1, "rgba(0,0,0,0)");
   ctx.fillStyle = topWash;
   ctx.fillRect(0, 0, width, height);
 
-  const lowerWash = ctx.createRadialGradient(width * 0.78, height * 0.88, 0, width * 0.78, height * 0.88, height * 0.62);
-  lowerWash.addColorStop(0, hexToRgba(theme.secondary, 0.18));
+  const lowerWash = ctx.createRadialGradient(width - primaryGlow.x, height - primaryGlow.y, 0, width - primaryGlow.x, height - primaryGlow.y, height * 0.62);
+  lowerWash.addColorStop(0, hexToRgba(theme.secondary, 0.16));
   lowerWash.addColorStop(0.58, hexToRgba(theme.gradient[0], 0.07));
   lowerWash.addColorStop(1, "rgba(0,0,0,0)");
   ctx.fillStyle = lowerWash;
@@ -47,9 +101,9 @@ function drawAtmosphericColorField(ctx, theme, width, height) {
     const y = 180 + band * 880 + variant * 18;
     const ribbon = ctx.createLinearGradient(0, y, width, y + 260);
     ribbon.addColorStop(0, "rgba(0,0,0,0)");
-    ribbon.addColorStop(0.28, hexToRgba(band % 2 ? theme.secondary : theme.accent, 0.045));
-    ribbon.addColorStop(0.5, hexToRgba(theme.gradient[1], 0.035));
-    ribbon.addColorStop(0.72, hexToRgba(band % 2 ? theme.accent : theme.secondary, 0.045));
+    ribbon.addColorStop(0.28, hexToRgba(band % 2 ? theme.secondary : theme.accent, 0.07));
+    ribbon.addColorStop(0.5, hexToRgba(theme.gradient[1], 0.055));
+    ribbon.addColorStop(0.72, hexToRgba(band % 2 ? theme.accent : theme.secondary, 0.07));
     ribbon.addColorStop(1, "rgba(0,0,0,0)");
     ctx.fillStyle = ribbon;
     ctx.save();
@@ -161,7 +215,7 @@ function hexToRgba(hex, alpha) {
   const r = parseInt(value.slice(0, 2), 16);
   const g = parseInt(value.slice(2, 4), 16);
   const b = parseInt(value.slice(4, 6), 16);
-  return `rgba(${r},${g},${b},${alpha})`;
+  return `rgba(${r},${g},${b},${Math.min(1, alpha * THEME_ALPHA_BOOST)})`;
 }
 
 function drawSoftGlow(ctx, x, y, r, color, alpha) {

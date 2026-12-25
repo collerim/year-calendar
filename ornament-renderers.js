@@ -1,32 +1,65 @@
 // Semantic ornaments, cultural illustration overlays, and signature glyphs.
 
-function drawSemanticOrnaments(ctx, theme, width, height) {
-  const variant = themeVariant(theme, 9);
-  drawMicroTexture(ctx, theme, width, height, variant);
-  drawCornerAccents(ctx, theme, width, height, variant);
+const SEMANTIC_ORNAMENT_RULES = [
+  ["water", drawWaveLattice],
+  ["botanical", drawBotanicalVines],
+  ["celebration", drawRibbonConfetti],
+  ["civic", drawCivicRosettes],
+  ["sky", drawConstellationVeil],
+  ["mountain", drawContourLines],
+  ["winter", drawFrostCrystals],
+  ["memorial", drawQuietLightMarks],
+  ["island", drawIslandFronds],
+  ["sun", drawSolarHalos],
+  ["light", drawSmallLanternGlow],
+  ["procession", drawFestivalDrums],
+  ["islamic", drawPrayerArchways],
+  ["folk", drawWovenBorders],
+  ["maritime", drawHarborSignals],
+  ["market", drawMarketStalls],
+  ["heritage", drawOliveSprigs],
+  ["remembrance", drawCommemorativeTorches],
+  ["literature", drawBookPressMarks],
+  ["religious", drawAncestralOfferings]
+];
 
-  if (hasTag(theme, "water")) drawWaveLattice(ctx, theme, width, height, variant);
-  if (hasTag(theme, "botanical")) drawBotanicalVines(ctx, theme, width, height, variant);
-  if (hasTag(theme, "celebration")) drawRibbonConfetti(ctx, theme, width, height, variant);
-  if (hasTag(theme, "civic")) drawCivicRosettes(ctx, theme, width, height, variant);
-  if (hasTag(theme, "sky")) drawConstellationVeil(ctx, theme, width, height, variant);
-  if (hasTag(theme, "mountain")) drawContourLines(ctx, theme, width, height, variant);
-  if (hasTag(theme, "winter")) drawFrostCrystals(ctx, theme, width, height, variant);
-  if (hasTag(theme, "memorial")) drawQuietLightMarks(ctx, theme, width, height, variant);
-  if (hasTag(theme, "island")) drawIslandFronds(ctx, theme, width, height, variant);
-  if (hasTag(theme, "sun")) drawSolarHalos(ctx, theme, width, height, variant);
-  if (hasTag(theme, "light")) drawSmallLanternGlow(ctx, theme, width, height, variant);
-  if (hasTag(theme, "procession")) drawFestivalDrums(ctx, theme, width, height, variant);
-  if (hasTag(theme, "islamic")) drawPrayerArchways(ctx, theme, width, height, variant);
-  if (hasTag(theme, "folk")) drawWovenBorders(ctx, theme, width, height, variant);
-  if (hasTag(theme, "maritime")) drawHarborSignals(ctx, theme, width, height, variant);
-  if (hasTag(theme, "market")) drawMarketStalls(ctx, theme, width, height, variant);
-  if (hasTag(theme, "heritage")) drawOliveSprigs(ctx, theme, width, height, variant);
-  if (hasTag(theme, "remembrance")) drawCommemorativeTorches(ctx, theme, width, height, variant);
-  if (hasTag(theme, "literature")) drawBookPressMarks(ctx, theme, width, height, variant);
-  if (hasTag(theme, "religious")) drawAncestralOfferings(ctx, theme, width, height, variant);
-  if (hasTag(theme, "celebration") && /carnival|mask|mardi|狂欢|面具/i.test(`${theme.title} ${theme.caption}`)) drawMaskConfetti(ctx, theme, width, height, variant);
-  drawSignatureOrnaments(ctx, theme, width, height, variant);
+const SIGNATURE_ORNAMENT_RULES = [
+  [(theme) => hasTag(theme, "civic"), drawCeremonialMedallions],
+  [(theme) => hasTag(theme, "celebration"), drawFoldedPaperFans],
+  [(theme) => hasTag(theme, "water") || hasTag(theme, "island"), drawTideGlyphs],
+  [(theme) => hasTag(theme, "botanical") || hasTag(theme, "harvest"), drawPressedSprigs],
+  [(theme) => hasTag(theme, "sky") || hasTag(theme, "light"), drawLuminousPearls],
+  [(theme) => hasTag(theme, "winter"), drawGlassBands],
+  [(theme) => hasTag(theme, "memorial"), drawRemembranceStems],
+  [(theme) => hasTag(theme, "culture"), drawCulturalGlyphs],
+  [(theme) => hasTag(theme, "seasonal"), drawSeasonalGlyphs]
+];
+
+function selectOrnamentGroups(groups, variant, limit) {
+  if (groups.length <= limit) return groups;
+  let seed = Math.imul((variant || 0) + 1, 2654435761) >>> 0;
+  const pool = groups.slice();
+  for (let i = pool.length - 1; i > 0; i--) {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    const j = seed % (i + 1);
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool.slice(0, limit);
+}
+
+function drawSemanticOrnaments(ctx, theme, width, height, variant = null) {
+  const resolvedVariant = variant ?? themeVariant(theme, 9);
+  drawMicroTexture(ctx, theme, width, height, resolvedVariant);
+  drawCornerAccents(ctx, theme, width, height, resolvedVariant);
+
+  const active = SEMANTIC_ORNAMENT_RULES.filter(([tag]) => hasTag(theme, tag));
+  if (hasTag(theme, "celebration") && /carnival|mask|mardi|狂欢|面具/i.test(`${theme.title} ${theme.caption}`)) {
+    active.push(["mask-confetti", drawMaskConfetti]);
+  }
+  for (const [, draw] of selectOrnamentGroups(active, resolvedVariant, 3)) {
+    draw(ctx, theme, width, height, resolvedVariant);
+  }
+  drawSignatureOrnaments(ctx, theme, width, height, resolvedVariant);
 }
 
 function drawMicroTexture(ctx, theme, width, height, variant) {
@@ -463,15 +496,10 @@ function drawCoastalSeal(ctx, theme, width, height) {
 }
 
 function drawSignatureOrnaments(ctx, theme, width, height, variant) {
-  if (hasTag(theme, "civic")) drawCeremonialMedallions(ctx, theme, width, height, variant);
-  if (hasTag(theme, "celebration")) drawFoldedPaperFans(ctx, theme, width, height, variant);
-  if (hasTag(theme, "water") || hasTag(theme, "island")) drawTideGlyphs(ctx, theme, width, height, variant);
-  if (hasTag(theme, "botanical") || hasTag(theme, "harvest")) drawPressedSprigs(ctx, theme, width, height, variant);
-  if (hasTag(theme, "sky") || hasTag(theme, "light")) drawLuminousPearls(ctx, theme, width, height, variant);
-  if (hasTag(theme, "winter")) drawGlassBands(ctx, theme, width, height, variant);
-  if (hasTag(theme, "memorial")) drawRemembranceStems(ctx, theme, width, height, variant);
-  if (hasTag(theme, "culture")) drawCulturalGlyphs(ctx, theme, width, height, variant);
-  if (hasTag(theme, "seasonal")) drawSeasonalGlyphs(ctx, theme, width, height, variant);
+  const active = SIGNATURE_ORNAMENT_RULES.filter(([matches]) => matches(theme));
+  for (const [, draw] of selectOrnamentGroups(active, variant, 2)) {
+    draw(ctx, theme, width, height, variant);
+  }
 }
 
 function drawCulturalGlyphs(ctx, theme, width, height, variant) {

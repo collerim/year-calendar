@@ -258,15 +258,26 @@ function applyCulturalPalette(theme) {
   const text = `${theme.title} ${theme.caption}`.toLowerCase();
   const countryPalette = theme.source?.countryCode ? CULTURAL_PALETTES[theme.source.countryCode] : null;
   const occasionPalette = OCCASION_PALETTES.find(([pattern]) => pattern.test(text))?.[1];
-  const palette = occasionPalette || countryPalette;
-  if (!palette) return theme;
+  if (!countryPalette && !occasionPalette) return theme;
+
+  // Country identity leads; a matching occasion palette tints it slightly so
+  // Christmas or Halloween still feels seasonal without flattening every
+  // country into the same palette.
+  const base = countryPalette || occasionPalette;
+  const tint = countryPalette && occasionPalette ? occasionPalette : null;
+  const blend = 0.28;
+  const gradient = tint
+    ? base.gradient.map((color, index) => mixHex(color, tint.gradient[index] || tint.gradient[0], blend))
+    : base.gradient;
+  const accent = tint ? mixHex(base.accent, tint.accent, blend) : base.accent;
+  const secondary = tint ? mixHex(base.secondary, tint.secondary, blend) : base.secondary;
 
   return {
     ...theme,
-    gradient: palette.gradient,
-    accent: palette.accent,
-    secondary: palette.secondary,
-    tags: Array.from(new Set([...theme.tags, ...(palette.tags || [])]))
+    gradient,
+    accent,
+    secondary,
+    tags: Array.from(new Set([...theme.tags, ...(base.tags || []), ...(tint?.tags || [])]))
   };
 }
 

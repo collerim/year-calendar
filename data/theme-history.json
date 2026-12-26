@@ -1,38 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T02:44:57.397Z",
+  "updatedAt": "2026-12-26T02:33:51.806Z",
   "days": {
-    "2026-11-11": {
-      "title": "Remembrance Day",
-      "motif": "doveGarland",
-      "gradient": [
-        "#1f191e",
-        "#682b34",
-        "#121418"
-      ],
-      "accent": "#da565e",
-      "secondary": "#e0e2e7",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "remembrance",
-        "light",
-        "civic",
-        "memorial",
-        "celebration",
-        "botanical"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "CA",
-        "countryName": "Canada",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-12": {
       "title": "Maore Day",
       "motif": "wovenPattern",
@@ -1327,30 +1296,26 @@
     },
     "2026-12-27": {
       "title": "Christmas Holiday",
-      "motif": "cosmicObservatory",
+      "motif": "stainedGlass",
       "gradient": [
-        "#131d26",
-        "#3a4e39",
-        "#141416"
+        "#131a2f",
+        "#38473e",
+        "#19161c"
       ],
-      "accent": "#c6b468",
-      "secondary": "#ca4e44",
+      "accent": "#baa66a",
+      "secondary": "#c34d47",
       "holidayFamily": "christmas",
       "popularityTier": "major",
       "scopeTier": "national",
       "tags": [
         "religious",
-        "botanical",
-        "culture",
         "heritage",
+        "light",
         "water",
         "island",
         "winter",
-        "light",
         "celebration",
-        "maritime",
-        "science",
-        "sky"
+        "maritime"
       ],
       "source": {
         "provider": "Nager.Date",
@@ -1364,23 +1329,23 @@
     },
     "2026-12-28": {
       "title": "Boxing Day",
-      "motif": "paperCut",
+      "motif": "aurora",
       "gradient": [
-        "#151f31",
-        "#314662",
-        "#131616"
+        "#1e2430",
+        "#36475e",
+        "#12151d"
       ],
-      "accent": "#72a1d3",
-      "secondary": "#d9585d",
+      "accent": "#719cc8",
+      "secondary": "#cc5260",
       "holidayFamily": "public-holiday",
       "popularityTier": "niche",
       "scopeTier": "national",
       "tags": [
         "sky",
-        "celebration",
+        "mountain",
         "light",
-        "civic",
-        "culture"
+        "celebration",
+        "civic"
       ],
       "source": {
         "provider": "Nager.Date",
@@ -1394,21 +1359,21 @@
     },
     "2026-12-29": {
       "title": "Independence Day",
-      "motif": "cityParade",
+      "motif": "sportsMedals",
       "gradient": [
-        "#141f30",
-        "#4b303e",
-        "#13151b"
+        "#201e34",
+        "#4f2f41",
+        "#18141a"
       ],
-      "accent": "#71a1d3",
-      "secondary": "#d85763",
+      "accent": "#7298cb",
+      "secondary": "#d2515d",
       "holidayFamily": "independence-day",
       "popularityTier": "common",
       "scopeTier": "national",
       "tags": [
-        "civic",
+        "sports",
         "celebration",
-        "procession"
+        "civic"
       ],
       "source": {
         "provider": "Nager.Date",
@@ -1424,12 +1389,12 @@
       "title": "Rizal Day",
       "motif": "wovenPattern",
       "gradient": [
-        "#1a1a20",
-        "#554533",
-        "#141614"
+        "#1d1c1e",
+        "#534330",
+        "#161915"
       ],
-      "accent": "#c7ab54",
-      "secondary": "#73b2d6",
+      "accent": "#bda24f",
+      "secondary": "#6faccc",
       "holidayFamily": "national-civic-day",
       "popularityTier": "niche",
       "scopeTier": "national",
@@ -1450,21 +1415,22 @@
     },
     "2026-12-31": {
       "title": "New Year's Eve",
-      "motif": "fireworks",
+      "motif": "laurelTorch",
       "gradient": [
-        "#1b1d2a",
-        "#543f53",
-        "#131317"
+        "#161f35",
+        "#4c3e57",
+        "#141720"
       ],
-      "accent": "#c8b267",
-      "secondary": "#71aad6",
+      "accent": "#b8a96b",
+      "secondary": "#6da6d4",
       "holidayFamily": "new-year",
       "popularityTier": "major",
       "scopeTier": "international",
       "tags": [
-        "sky",
-        "celebration",
+        "civic",
+        "remembrance",
         "light",
+        "sky",
         "fireworks"
       ],
       "source": {
@@ -1480,14 +1446,14 @@
     },
     "2027-01-01": {
       "title": "New Year's Day",
-      "motif": "stainedGlass",
+      "motif": "templeBells",
       "gradient": [
-        "#141d2e",
-        "#503f55",
-        "#11161a"
+        "#231c2e",
+        "#563c52",
+        "#11161c"
       ],
-      "accent": "#c2b26a",
-      "secondary": "#70aeda",
+      "accent": "#c1a766",
+      "secondary": "#6aa5d0",
       "holidayFamily": "saint-day",
       "popularityTier": "iconic",
       "scopeTier": "national",
@@ -1509,27 +1475,59 @@
       }
     },
     "2027-01-02": {
-      "title": "Victory of Fidel Castro",
-      "motif": "laurelTorch",
+      "title": "New Year's Day",
+      "motif": "cityParade",
       "gradient": [
-        "#191514",
-        "#5d392e",
-        "#161313"
+        "#221d36",
+        "#543d57",
+        "#141a17"
       ],
-      "accent": "#c8a953",
-      "secondary": "#cb5043",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
+      "accent": "#c0a86b",
+      "secondary": "#6da8cb",
+      "holidayFamily": "new-year",
+      "popularityTier": "iconic",
       "scopeTier": "national",
       "tags": [
         "civic",
-        "remembrance",
+        "celebration",
+        "procession",
+        "water",
+        "island",
+        "fireworks",
         "light"
       ],
       "source": {
         "provider": "Nager.Date",
-        "countryCode": "CU",
-        "countryName": "Cuba",
+        "countryCode": "WS",
+        "countryName": "Samoa",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-03": {
+      "title": "Revolution Day",
+      "motif": "wovenPattern",
+      "gradient": [
+        "#172428",
+        "#4f4937",
+        "#14171e"
+      ],
+      "accent": "#b9a756",
+      "secondary": "#6daad5",
+      "holidayFamily": "revolution-day",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "culture",
+        "civic",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "BF",
+        "countryName": "Burkina Faso",
         "typeLabels": [
           "公众节日"
         ],

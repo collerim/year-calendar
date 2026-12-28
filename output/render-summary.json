@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-27T01:48:16.113Z",
-  "baseDate": "2026-12-28",
-  "ensuredThrough": "2027-01-04",
+  "generatedAt": "2026-12-28T02:19:21.946Z",
+  "baseDate": "2026-12-29",
+  "ensuredThrough": "2027-01-05",
   "generated": [
-    {
-      "date": "2026-12-28",
-      "output": "output/2026/2026.12/2026.12.28.png",
-      "selectedTheme": "Boxing Day",
-      "selectedMotif": "aurora",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 67,
-        "popularity": 14,
-        "jitter": 4.842,
-        "motifPenalty": 0,
-        "culturalPenalty": 48,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -4.158
-      },
-      "discardedCount": 7
-    },
     {
       "date": "2026-12-29",
       "output": "output/2026/2026.12/2026.12.29.png",
@@ -146,6 +128,24 @@
         "finalScore": -5.78
       },
       "discardedCount": 5
+    },
+    {
+      "date": "2027-01-05",
+      "output": "output/2027/2027.01/2027.01.05.png",
+      "selectedTheme": "Christmas Day",
+      "selectedMotif": "musicWaves",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 69,
+        "popularity": 36,
+        "jitter": 5.156,
+        "motifPenalty": 0,
+        "culturalPenalty": 48,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 20.156
+      },
+      "discardedCount": 1
     }
   ],
   "skipped": [],

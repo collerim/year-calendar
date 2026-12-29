@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-28T02:19:21.946Z",
-  "baseDate": "2026-12-29",
-  "ensuredThrough": "2027-01-05",
+  "generatedAt": "2026-12-29T04:21:37.520Z",
+  "baseDate": "2026-12-30",
+  "ensuredThrough": "2027-01-06",
   "generated": [
-    {
-      "date": "2026-12-29",
-      "output": "output/2026/2026.12/2026.12.29.png",
-      "selectedTheme": "Independence Day",
-      "selectedMotif": "sportsMedals",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 69,
-        "popularity": 26,
-        "jitter": 1.734,
-        "motifPenalty": 0,
-        "culturalPenalty": 48,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 6.734
-      },
-      "discardedCount": 1
-    },
     {
       "date": "2026-12-30",
       "output": "output/2026/2026.12/2026.12.30.png",
@@ -146,6 +128,24 @@
         "finalScore": 20.156
       },
       "discardedCount": 1
+    },
+    {
+      "date": "2027-01-06",
+      "output": "output/2027/2027.01/2027.01.06.png",
+      "selectedTheme": "Epiphany",
+      "selectedMotif": "ancestralTable",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 65,
+        "popularity": 18,
+        "jitter": 2.547,
+        "motifPenalty": 0,
+        "culturalPenalty": 20,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 23.547
+      },
+      "discardedCount": 7
     }
   ],
   "skipped": [],

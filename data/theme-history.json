@@ -1,30 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T02:19:21.945Z",
+  "updatedAt": "2026-12-29T04:21:37.519Z",
   "days": {
-    "2026-11-14": {
-      "title": "十一月山色",
-      "motif": "aurora",
-      "gradient": [
-        "#191c25",
-        "#2f4252",
-        "#12171d"
-      ],
-      "accent": "#76a1bf",
-      "secondary": "#b6c0d1",
-      "holidayFamily": "seasonal-fallback",
-      "popularityTier": "niche",
-      "scopeTier": "unknown",
-      "tags": [
-        "sky",
-        "mountain",
-        "light",
-        "winter",
-        "seasonal",
-        "month-mood"
-      ],
-      "source": null
-    },
     "2026-11-15": {
       "title": "Republic Proclamation Day",
       "motif": "cityParade",
@@ -1529,6 +1506,36 @@
         "provider": "Nager.Date",
         "countryCode": "AM",
         "countryName": "Armenia",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-06": {
+      "title": "Epiphany",
+      "motif": "ancestralTable",
+      "gradient": [
+        "#122d2c",
+        "#483c3d",
+        "#1a1717"
+      ],
+      "accent": "#62ac70",
+      "secondary": "#d25453",
+      "holidayFamily": "religious-observance",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "remembrance",
+        "religious",
+        "light",
+        "civic",
+        "botanical"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "IT",
+        "countryName": "Italy",
         "typeLabels": [
           "公众节日"
         ],

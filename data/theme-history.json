@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T02:55:40.706Z",
+  "updatedAt": "2026-12-31T02:56:06.898Z",
   "days": {
-    "2026-11-16": {
-      "title": "International Day for Tolerance",
-      "motif": "candle",
-      "gradient": [
-        "#131b2e",
-        "#453c50",
-        "#111318"
-      ],
-      "accent": "#dcba5c",
-      "secondary": "#dfdfca",
-      "holidayFamily": "rights-observance",
-      "popularityTier": "common",
-      "scopeTier": "international",
-      "tags": [
-        "memorial",
-        "light",
-        "winter",
-        "civic",
-        "celebration",
-        "culture",
-        "international"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-17": {
       "title": "Struggle for Freedom and Democracy Day",
       "motif": "oliveBranches",
@@ -1538,6 +1506,37 @@
         "typeLabels": [
           "公众节日"
         ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-08": {
+      "title": "Birth of Jesus Christ (Christmas in the old style)",
+      "motif": "lanterns",
+      "gradient": [
+        "#151f25",
+        "#394b37",
+        "#121a1c"
+      ],
+      "accent": "#bbaa63",
+      "secondary": "#bc5147",
+      "holidayFamily": "christmas",
+      "popularityTier": "major",
+      "scopeTier": "national",
+      "tags": [
+        "light",
+        "celebration",
+        "culture",
+        "winter"
+      ],
+      "source": {
+        "provider": "OpenHolidays",
+        "countryCode": "MD",
+        "countryName": "Moldova",
+        "typeLabels": [
+          "公众节日",
+          "全国性"
+        ],
+        "nationwide": true,
         "subdivisions": []
       }
     }

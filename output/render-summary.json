@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-30T02:55:40.706Z",
-  "baseDate": "2026-12-31",
-  "ensuredThrough": "2027-01-07",
+  "generatedAt": "2026-12-31T02:56:06.899Z",
+  "baseDate": "2027-01-01",
+  "ensuredThrough": "2027-01-08",
   "generated": [
-    {
-      "date": "2026-12-31",
-      "output": "output/2026/2026.12/2026.12.31.png",
-      "selectedTheme": "New Year's Eve",
-      "selectedMotif": "laurelTorch",
-      "contentSource": "curated",
-      "selectedScoreBreakdown": {
-        "basePriority": 82,
-        "popularity": 26,
-        "jitter": 5.482,
-        "motifPenalty": 0,
-        "culturalPenalty": 48,
-        "holidayFamilyPenalty": 7,
-        "colorPenalty": 42,
-        "finalScore": 16.482
-      },
-      "discardedCount": 8
-    },
     {
       "date": "2027-01-01",
       "output": "output/2027/2027.01/2027.01.01.png",
@@ -146,6 +128,24 @@
         "finalScore": 3.32
       },
       "discardedCount": 7
+    },
+    {
+      "date": "2027-01-08",
+      "output": "output/2027/2027.01/2027.01.08.png",
+      "selectedTheme": "Birth of Jesus Christ (Christmas in the old style)",
+      "selectedMotif": "lanterns",
+      "contentSource": "structured",
+      "selectedScoreBreakdown": {
+        "basePriority": 69,
+        "popularity": 34,
+        "jitter": 2.289,
+        "motifPenalty": 0,
+        "culturalPenalty": 44,
+        "holidayFamilyPenalty": 18,
+        "colorPenalty": 42,
+        "finalScore": 1.289
+      },
+      "discardedCount": 2
     }
   ],
   "skipped": [],

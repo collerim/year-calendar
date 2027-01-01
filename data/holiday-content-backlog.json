@@ -11,9 +11,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2027-12-09"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -45,7 +46,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-06-25"
       ],
@@ -61,9 +62,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-09-24",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-10-31"
+        "2026-10-31",
+        "2027-10-31"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -78,9 +80,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-11"
+        "2026-12-11",
+        "2027-12-11"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -95,7 +98,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-21",
         "2027-10-21"
@@ -113,13 +116,46 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-13",
         "2027-10-13"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "bj|peoples sovereignty day",
+      "title": "People's Sovereignty Day",
+      "countries": [
+        "BJ"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-28"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "bj|vodoun festival",
+      "title": "Vodoun Festival",
+      "countries": [
+        "BJ"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-07",
+        "2027-01-08"
+      ],
+      "status": "missing"
     },
     {
       "key": "bl|abolition day",
@@ -131,7 +167,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-09",
         "2027-10-09"
@@ -149,9 +185,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-04"
+        "2026-12-04",
+        "2027-12-03"
       ],
       "status": "missing"
     },
@@ -182,12 +219,45 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-16"
+        "2026-11-16",
+        "2027-11-16"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "br|carnival",
+      "title": "Carnival",
+      "countries": [
+        "BR"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-09"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "cf|barthelemy boganda day",
+      "title": "Barthelemy Boganda Day",
+      "countries": [
+        "CF"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-03-29"
+      ],
+      "status": "missing"
     },
     {
       "key": "ch|st martins day",
@@ -199,9 +269,10 @@
         "OpenHolidays"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-11"
+        "2026-11-11",
+        "2027-11-11"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -216,9 +287,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-15"
+        "2026-11-15",
+        "2027-11-15"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -233,13 +305,45 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-26",
         "2027-10-26"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "cl|additional national holiday",
+      "title": "Additional National Holiday",
+      "countries": [
+        "CL"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-09-17"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "cl|birth of bernardo ohiggins",
+      "title": "Birth of Bernardo O'Higgins",
+      "countries": [
+        "CL"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-20"
+      ],
+      "status": "missing"
     },
     {
       "key": "cw|curaçao day",
@@ -251,7 +355,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-10",
         "2027-10-10"
@@ -269,7 +373,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-05",
         "2027-10-04"
@@ -293,6 +397,54 @@
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "dm|national day of community service",
+      "title": "National Day of Community Service",
+      "countries": [
+        "DM"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-11-04"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "do|day of kings",
+      "title": "Day of Kings",
+      "countries": [
+        "DO"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-04"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "es|anniversary of the first basque government",
+      "title": "Anniversary of the first Basque Government",
+      "countries": [
+        "ES"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-10-07"
+      ],
+      "status": "missing"
     },
     {
       "key": "es|regional holiday in valencia",
@@ -321,7 +473,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-09-27",
         "2027-09-27"
@@ -339,12 +491,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-08"
+        "2026-12-08",
+        "2027-12-08"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "fk|peat cutting day",
+      "title": "Peat Cutting Day",
+      "countries": [
+        "FK"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-10-04"
+      ],
+      "status": "missing"
     },
     {
       "key": "fm|presidents day",
@@ -356,9 +525,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-23"
+        "2026-11-23",
+        "2027-11-23"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -389,13 +559,206 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-09",
         "2027-10-08"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "fm|veterans day",
+      "title": "Veterans Day",
+      "countries": [
+        "FM"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-11-11"
+      ],
+      "status": "legacy-only"
+    },
+    {
+      "key": "gd|carnival monday",
+      "title": "Carnival Monday",
+      "countries": [
+        "GD"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-09"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "gd|carnival tuesday",
+      "title": "Carnival Tuesday",
+      "countries": [
+        "GD"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-10"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "gd|national heroes day",
+      "title": "National Heroes' Day",
+      "countries": [
+        "GD"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-10-19"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "gi|late summer bank holiday",
+      "title": "Late Summer Bank Holiday",
+      "countries": [
+        "GI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-30"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "gp|abolition day",
+      "title": "Abolition Day",
+      "countries": [
+        "GP"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-27"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "id|chinese new year",
+      "title": "Chinese New Year",
+      "countries": [
+        "ID"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "id|eid al-fitr",
+      "title": "Eid al-Fitr",
+      "countries": [
+        "ID"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-03-10",
+        "2027-03-11"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "id|islamic new year",
+      "title": "Islamic New Year",
+      "countries": [
+        "ID"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "id|isra and miraj",
+      "title": "Isra and Mi'raj",
+      "countries": [
+        "ID"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-05"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "id|vesak day",
+      "title": "Vesak Day",
+      "countries": [
+        "ID"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-20"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "im|spring bank holiday",
+      "title": "Spring Bank Holiday",
+      "countries": [
+        "IM"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-31"
+      ],
+      "status": "missing"
     },
     {
       "key": "iq|victory day",
@@ -407,9 +770,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2027-12-10"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -424,7 +788,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-15",
         "2027-10-15"
@@ -442,7 +806,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-29",
         "2027-10-29"
@@ -460,9 +824,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-09"
+        "2026-11-09",
+        "2027-11-09"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -477,7 +842,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-10",
         "2026-10-11",
@@ -497,11 +862,14 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2027-11-12",
+        "2027-11-13",
+        "2027-11-14"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -516,9 +884,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2027-12-10"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -533,12 +902,45 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-12"
+        "2026-11-12",
+        "2027-11-12"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "lc|emancipation day",
+      "title": "Emancipation Day",
+      "countries": [
+        "LC"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-01"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "li|nativity of our lady",
+      "title": "Nativity of Our Lady",
+      "countries": [
+        "LI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-09-08"
+      ],
+      "status": "missing"
     },
     {
       "key": "lr|william v. s. tubmans birthday",
@@ -550,9 +952,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2027-11-29"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -567,7 +970,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-09-22",
         "2027-09-22"
@@ -585,9 +988,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-07"
+        "2026-11-07",
+        "2027-11-07"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -602,9 +1006,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2027-12-05"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -619,7 +1024,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-01",
         "2027-10-01"
@@ -637,7 +1042,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-15",
         "2027-10-15"
@@ -655,9 +1060,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-05"
+        "2026-12-05",
+        "2027-12-05"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -672,9 +1078,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-21"
+        "2026-11-21",
+        "2027-11-21"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -689,7 +1096,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-10-05"
       ],
@@ -705,13 +1112,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-23",
         "2027-10-23"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "ma|unity day",
+      "title": "Unity Day",
+      "countries": [
+        "MA"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-10-31"
+      ],
+      "status": "missing"
     },
     {
       "key": "mh|gospel day",
@@ -723,9 +1146,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-04"
+        "2026-12-04",
+        "2027-12-03"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -740,9 +1164,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-09-24",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-09-25"
+        "2026-09-25",
+        "2027-09-24"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -757,9 +1182,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-17"
+        "2026-11-17",
+        "2027-11-17"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -774,12 +1200,63 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-08"
+        "2026-12-08",
+        "2027-12-08"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "ml|ashura (roughly date)",
+      "title": "Ashura (Roughly Date)",
+      "countries": [
+        "ML"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-06-14"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "mn|buddha day",
+      "title": "Buddha Day",
+      "countries": [
+        "MN"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-20"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "mn|lunar new year (tsagaan sar)",
+      "title": "Lunar New Year (Tsagaan Sar)",
+      "countries": [
+        "MN"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-07",
+        "2027-02-08",
+        "2027-02-09"
+      ],
+      "status": "missing"
     },
     {
       "key": "mp|citizenship day",
@@ -791,9 +1268,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-04"
+        "2026-11-04",
+        "2027-11-04"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -808,12 +1286,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-09-24",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-10-13"
+        "2026-10-13",
+        "2027-10-11"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "ms|day of prayer and thanksgiving",
+      "title": "Day of Prayer and Thanksgiving",
+      "countries": [
+        "MS"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-07-14"
+      ],
+      "status": "missing"
     },
     {
       "key": "mw|mothers day",
@@ -825,7 +1320,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-15",
         "2027-10-15"
@@ -851,6 +1346,86 @@
       "resolvedOn": "2026-09-24"
     },
     {
+      "key": "ni|anniversary of the death of augusto c. sandino",
+      "title": "Anniversary of the Death of Augusto C. Sandino",
+      "countries": [
+        "NI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-21"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "ni|anniversary of the death of carlos fonseca",
+      "title": "Anniversary of the Death of Carlos Fonseca",
+      "countries": [
+        "NI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-11-08"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "ni|birthday of rubén darío",
+      "title": "Birthday of Rubén Darío",
+      "countries": [
+        "NI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-18"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "ni|mothers day",
+      "title": "Mother's Day",
+      "countries": [
+        "NI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "ni|national day of reconciliation and peace",
+      "title": "National Day of Reconciliation and Peace",
+      "countries": [
+        "NI"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-02-02"
+      ],
+      "status": "missing"
+    },
+    {
       "key": "nr|angam day",
       "title": "Angam Day",
       "countries": [
@@ -860,13 +1435,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-26",
         "2027-10-26"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "nr|ronphos handover day",
+      "title": "RONPhos Handover Day",
+      "countries": [
+        "NR"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-07-01"
+      ],
+      "status": "missing"
     },
     {
       "key": "nr|sir hammer deroburt day",
@@ -878,7 +1469,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-09-25",
         "2027-09-25"
@@ -896,7 +1487,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-26",
         "2027-10-25"
@@ -914,9 +1505,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-05"
+        "2026-11-05",
+        "2027-11-05"
       ],
       "status": "missing"
     },
@@ -930,9 +1522,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-21"
+        "2026-12-21",
+        "2027-12-20"
       ],
       "status": "missing"
     },
@@ -946,7 +1539,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-06-07"
       ],
@@ -962,9 +1555,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2027-12-09"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -979,12 +1573,45 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-20"
+        "2026-11-20",
+        "2027-11-20"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "pg|national day of repentance",
+      "title": "National Day of Repentance",
+      "countries": [
+        "PG"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-26"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "pg|national remembrance day",
+      "title": "National Remembrance Day",
+      "countries": [
+        "PG"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-07-23"
+      ],
+      "status": "missing"
     },
     {
       "key": "pw|family day",
@@ -996,9 +1623,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-27"
+        "2026-11-27",
+        "2027-11-26"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -1038,6 +1666,22 @@
       "resolvedOn": "2026-09-24"
     },
     {
+      "key": "sr|three kings day",
+      "title": "Three Kings Day",
+      "countries": [
+        "SR"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-06"
+      ],
+      "status": "missing"
+    },
+    {
       "key": "st|agricultural reform day",
       "title": "Agricultural Reform Day",
       "countries": [
@@ -1047,13 +1691,45 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-09-30",
         "2027-09-30"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "sv|feast of the divine saviour of the world",
+      "title": "Feast of the Divine Saviour of the World",
+      "countries": [
+        "SV"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-06"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "tc|commonwealth day",
+      "title": "Commonwealth Day",
+      "countries": [
+        "TC"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-03-08"
+      ],
+      "status": "missing"
     },
     {
       "key": "tc|national heritage day",
@@ -1083,9 +1759,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2027-12-01"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -1100,12 +1777,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-28"
+        "2026-11-28",
+        "2027-11-28"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "tk|anzac day",
+      "title": "Anzac Day",
+      "countries": [
+        "TK"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-04-25"
+      ],
+      "status": "missing"
     },
     {
       "key": "to|anniversary of the coronation of h.m. king george tubou i",
@@ -1117,9 +1811,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-12-04"
+        "2026-12-04",
+        "2027-12-04"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -1134,9 +1829,25 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-07-04"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "tt|emancipation day",
+      "title": "Emancipation Day",
+      "countries": [
+        "TT"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-01"
       ],
       "status": "missing"
     },
@@ -1150,7 +1861,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-01",
         "2027-10-01"
@@ -1168,7 +1879,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-02",
         "2027-10-02"
@@ -1186,13 +1897,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-14",
         "2027-10-14"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "uy|childrens day",
+      "title": "Children's Day",
+      "countries": [
+        "UY"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-01-06"
+      ],
+      "status": "missing"
     },
     {
       "key": "uy|day of the race",
@@ -1204,9 +1931,25 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-10-12"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "uz|day of remembrance and honour",
+      "title": "Day of Remembrance and Honour",
+      "countries": [
+        "UZ"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-05-10"
       ],
       "status": "missing"
     },
@@ -1220,9 +1963,25 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2027-10-12"
+      ],
+      "status": "missing"
+    },
+    {
+      "key": "vg|emancipation monday",
+      "title": "Emancipation Monday",
+      "countries": [
+        "VG"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-08-02"
       ],
       "status": "missing"
     },
@@ -1236,7 +1995,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-19",
         "2027-10-18"
@@ -1254,12 +2013,29 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-23"
+        "2026-11-23",
+        "2027-11-22"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
+    },
+    {
+      "key": "vg|virgin islands day",
+      "title": "Virgin Islands Day",
+      "countries": [
+        "VG"
+      ],
+      "providers": [
+        "Nager.Date"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "dates": [
+        "2027-07-01"
+      ],
+      "status": "missing"
     },
     {
       "key": "vu|national unity day",
@@ -1271,9 +2047,10 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2027-11-29"
       ],
       "status": "resolved",
       "resolvedOn": "2026-09-24"
@@ -1288,7 +2065,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-14",
         "2027-10-14"
@@ -1306,7 +2083,7 @@
         "Nager.Date"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2027-01-02",
       "dates": [
         "2026-10-19",
         "2027-10-18"

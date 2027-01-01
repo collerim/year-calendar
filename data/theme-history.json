@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:56:06.898Z",
+  "updatedAt": "2027-01-01T03:01:14.975Z",
   "days": {
-    "2026-11-17": {
-      "title": "Struggle for Freedom and Democracy Day",
-      "motif": "oliveBranches",
-      "gradient": [
-        "#172525",
-        "#4d5e35",
-        "#111819"
-      ],
-      "accent": "#93a26a",
-      "secondary": "#c8af5a",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
-      "scopeTier": "unknown",
-      "tags": [
-        "heritage",
-        "botanical",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "SK",
-        "countryName": "Slovakia",
-        "typeLabels": [
-          "纪念日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-18": {
       "title": "Independence Day",
       "motif": "crescentLantern",
@@ -1537,6 +1508,35 @@
           "全国性"
         ],
         "nationwide": true,
+        "subdivisions": []
+      }
+    },
+    "2027-01-09": {
+      "title": "Martyrs' Day",
+      "motif": "laurelTorch",
+      "gradient": [
+        "#201a2a",
+        "#444756",
+        "#10161c"
+      ],
+      "accent": "#d8cfbc",
+      "secondary": "#bdac6a",
+      "holidayFamily": "remembrance",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "remembrance",
+        "light",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "PA",
+        "countryName": "Panama",
+        "typeLabels": [
+          "公众节日"
+        ],
         "subdivisions": []
       }
     }

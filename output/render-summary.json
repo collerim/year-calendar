@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2027-01-01T03:01:14.976Z",
-  "baseDate": "2027-01-02",
-  "ensuredThrough": "2027-01-09",
+  "generatedAt": "2027-01-02T02:50:54.298Z",
+  "baseDate": "2027-01-03",
+  "ensuredThrough": "2027-01-10",
   "generated": [
-    {
-      "date": "2027-01-02",
-      "output": "output/2027/2027.01/2027.01.02.png",
-      "selectedTheme": "New Year's Day",
-      "selectedMotif": "cityParade",
-      "contentSource": "structured",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 36,
-        "jitter": 5.32,
-        "motifPenalty": 0,
-        "culturalPenalty": 48,
-        "holidayFamilyPenalty": 30,
-        "colorPenalty": 42,
-        "finalScore": -5.68
-      },
-      "discardedCount": 7
-    },
     {
       "date": "2027-01-03",
       "output": "output/2027/2027.01/2027.01.03.png",
@@ -55,7 +37,7 @@
         "colorPenalty": 42,
         "finalScore": -5.78
       },
-      "discardedCount": 5
+      "discardedCount": 6
     },
     {
       "date": "2027-01-05",
@@ -64,16 +46,16 @@
       "selectedMotif": "musicWaves",
       "contentSource": "structured",
       "selectedScoreBreakdown": {
-        "basePriority": 69,
+        "basePriority": 66,
         "popularity": 36,
         "jitter": 5.156,
         "motifPenalty": 0,
         "culturalPenalty": 48,
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
-        "finalScore": 20.156
+        "finalScore": 17.156
       },
-      "discardedCount": 1
+      "discardedCount": 2
     },
     {
       "date": "2027-01-06",
@@ -84,12 +66,12 @@
       "selectedScoreBreakdown": {
         "basePriority": 65,
         "popularity": 18,
-        "jitter": 2.547,
+        "jitter": 5.238,
         "motifPenalty": 0,
         "culturalPenalty": 20,
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
-        "finalScore": 23.547
+        "finalScore": 26.238
       },
       "discardedCount": 7
     },
@@ -100,34 +82,34 @@
       "selectedMotif": "cityParade",
       "contentSource": "structured",
       "selectedScoreBreakdown": {
-        "basePriority": 73,
+        "basePriority": 69,
         "popularity": 26,
         "jitter": 4.32,
         "motifPenalty": 10,
         "culturalPenalty": 48,
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
-        "finalScore": 3.32
+        "finalScore": -0.68
       },
       "discardedCount": 7
     },
     {
       "date": "2027-01-08",
       "output": "output/2027/2027.01/2027.01.08.png",
-      "selectedTheme": "Birth of Jesus Christ (Christmas in the old style)",
-      "selectedMotif": "lanterns",
+      "selectedTheme": "Christmas Day (Orthodox)",
+      "selectedMotif": "stainedGlass",
       "contentSource": "structured",
       "selectedScoreBreakdown": {
-        "basePriority": 69,
-        "popularity": 34,
-        "jitter": 2.289,
+        "basePriority": 66,
+        "popularity": 36,
+        "jitter": 3.621,
         "motifPenalty": 0,
-        "culturalPenalty": 44,
+        "culturalPenalty": 48,
         "holidayFamilyPenalty": 18,
         "colorPenalty": 42,
-        "finalScore": 1.289
+        "finalScore": -2.379
       },
-      "discardedCount": 2
+      "discardedCount": 3
     },
     {
       "date": "2027-01-09",
@@ -146,6 +128,24 @@
         "finalScore": -13.206
       },
       "discardedCount": 0
+    },
+    {
+      "date": "2027-01-10",
+      "output": "output/2027/2027.01/2027.01.10.png",
+      "selectedTheme": "一月茶汽",
+      "selectedMotif": "teaSteam",
+      "contentSource": "seasonal",
+      "selectedScoreBreakdown": {
+        "basePriority": 28.75,
+        "popularity": 0,
+        "jitter": 5.431,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -7.819
+      },
+      "discardedCount": 10
     }
   ],
   "skipped": [],
@@ -158,8 +158,8 @@
       "issues": [],
       "warnings": [],
       "sourceStats": {
-        "nagerRequests": 408,
-        "nagerSuccessfulRequests": 408,
+        "nagerRequests": 205,
+        "nagerSuccessfulRequests": 205,
         "nagerFailedRequests": 0,
         "nagerErrorSamples": [],
         "openHolidaysRequests": 36,
@@ -167,14 +167,109 @@
         "openHolidaysFailedRequests": 0,
         "openHolidaysErrorSamples": []
       },
-      "generatedAt": "2026-11-01T20:35:20.452Z"
+      "generatedAt": "2027-01-01T22:20:36.675Z"
     },
     "contentCoverage": {
-      "status": "complete",
-      "missingCount": 0,
+      "status": "degraded",
+      "missingCount": 5,
       "legacyOnlyCount": 0
     }
   },
-  "contentGaps": [],
+  "contentGaps": [
+    {
+      "key": "bj|vodoun festival",
+      "title": "Vodoun Festival",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "BJ"
+      ],
+      "dates": [
+        "2027-01-07",
+        "2027-01-08"
+      ],
+      "localNames": [
+        "Fête annuelle des religions traditionnelles"
+      ],
+      "typeLabels": [
+        "公众节日"
+      ]
+    },
+    {
+      "key": "do|day of kings",
+      "title": "Day of Kings",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "DO"
+      ],
+      "dates": [
+        "2027-01-04"
+      ],
+      "localNames": [
+        "Día de Reyes"
+      ],
+      "typeLabels": [
+        "公众节日"
+      ]
+    },
+    {
+      "key": "id|isra and miraj",
+      "title": "Isra and Mi'raj",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "dates": [
+        "2027-01-05"
+      ],
+      "localNames": [
+        "Isra Mikraj Nabi Muhammad SAW"
+      ],
+      "typeLabels": [
+        "公众节日"
+      ]
+    },
+    {
+      "key": "sr|three kings day",
+      "title": "Three Kings Day",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "SR"
+      ],
+      "dates": [
+        "2027-01-06"
+      ],
+      "localNames": [],
+      "typeLabels": [
+        "公众节日"
+      ]
+    },
+    {
+      "key": "uy|childrens day",
+      "title": "Children's Day",
+      "providers": [
+        "Nager.Date"
+      ],
+      "countries": [
+        "UY"
+      ],
+      "dates": [
+        "2027-01-06"
+      ],
+      "localNames": [
+        "Día de los Niños"
+      ],
+      "typeLabels": [
+        "公众节日"
+      ]
+    }
+  ],
   "legacyOnly": []
 }

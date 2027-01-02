@@ -1,38 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T03:01:14.975Z",
+  "updatedAt": "2027-01-02T02:50:54.297Z",
   "days": {
-    "2026-11-18": {
-      "title": "Independence Day",
-      "motif": "crescentLantern",
-      "gradient": [
-        "#151927",
-        "#373e5a",
-        "#121617"
-      ],
-      "accent": "#c8b167",
-      "secondary": "#71b3d7",
-      "holidayFamily": "independence-day",
-      "popularityTier": "major",
-      "scopeTier": "national",
-      "tags": [
-        "islamic",
-        "religious",
-        "light",
-        "sky",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "MA",
-        "countryName": "Morocco",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-19": {
       "title": "National Day",
       "motif": "cityParade",
@@ -1426,11 +1395,11 @@
       "title": "Epiphany",
       "motif": "ancestralTable",
       "gradient": [
-        "#122d2c",
-        "#483c3d",
+        "#1c2529",
+        "#50363b",
         "#1a1717"
       ],
-      "accent": "#62ac70",
+      "accent": "#69a66e",
       "secondary": "#d25453",
       "holidayFamily": "religious-observance",
       "popularityTier": "niche",
@@ -1481,33 +1450,32 @@
       }
     },
     "2027-01-08": {
-      "title": "Birth of Jesus Christ (Christmas in the old style)",
-      "motif": "lanterns",
+      "title": "Christmas Day (Orthodox)",
+      "motif": "stainedGlass",
       "gradient": [
-        "#151f25",
-        "#394b37",
+        "#111b30",
+        "#36483e",
         "#121a1c"
       ],
-      "accent": "#bbaa63",
+      "accent": "#b9a76a",
       "secondary": "#bc5147",
       "holidayFamily": "christmas",
-      "popularityTier": "major",
+      "popularityTier": "iconic",
       "scopeTier": "national",
       "tags": [
+        "religious",
+        "heritage",
         "light",
-        "celebration",
-        "culture",
-        "winter"
+        "winter",
+        "celebration"
       ],
       "source": {
-        "provider": "OpenHolidays",
+        "provider": "Nager.Date",
         "countryCode": "MD",
         "countryName": "Moldova",
         "typeLabels": [
-          "公众节日",
-          "全国性"
+          "公众节日"
         ],
-        "nationwide": true,
         "subdivisions": []
       }
     },
@@ -1515,12 +1483,12 @@
       "title": "Martyrs' Day",
       "motif": "laurelTorch",
       "gradient": [
-        "#201a2a",
-        "#444756",
-        "#10161c"
+        "#23181c",
+        "#5f3832",
+        "#111418"
       ],
-      "accent": "#d8cfbc",
-      "secondary": "#bdac6a",
+      "accent": "#c2a155",
+      "secondary": "#bb4e45",
       "holidayFamily": "remembrance",
       "popularityTier": "niche",
       "scopeTier": "national",
@@ -1539,6 +1507,29 @@
         ],
         "subdivisions": []
       }
+    },
+    "2027-01-10": {
+      "title": "一月茶汽",
+      "motif": "teaSteam",
+      "gradient": [
+        "#1f1a31",
+        "#353b56",
+        "#171215"
+      ],
+      "accent": "#8c9cbd",
+      "secondary": "#b4adb8",
+      "holidayFamily": "seasonal-fallback",
+      "popularityTier": "niche",
+      "scopeTier": "unknown",
+      "tags": [
+        "culture",
+        "light",
+        "winter",
+        "sky",
+        "seasonal",
+        "month-mood"
+      ],
+      "source": null
     }
   }
 }
